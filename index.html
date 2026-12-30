@@ -58,7 +58,6 @@ section{padding:86px 0}.section-head{display:flex;justify-content:space-between;
   transition: transform .35s ease, border-color .35s ease,
               box-shadow .35s ease;
 }
-
 .service:hover {
   transform: translateY(-7px);
   border-color: var(--lime);
@@ -87,7 +86,28 @@ html {
     transition-duration: .01ms !important;
     scroll-behavior: auto !important;
   }
-}</style></head>
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(35px);
+  transition: opacity .8s ease, transform .8s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+</style></head>
 <body>
 <header><div class="wrap nav"><a class="brand" href="#">REALISTIC<span>®</span> STUDIO</a><nav class="navlinks"><a href="#services">Услуги</a><a href="#work">Подход</a><a href="#process">Этапы</a><a href="#contact">Контакты</a></nav><a class="nav-cta" href="#contact">Обсудить проект ↗</a><button class="menu" aria-label="Открыть меню" aria-expanded="false">☰</button></div></header>
 <main>
