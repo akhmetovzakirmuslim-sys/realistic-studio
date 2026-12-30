@@ -36,7 +36,6 @@ footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-s
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 .reveal{opacity:0;transform:translateY(35px);transition:opacity .8s ease,transform .8s ease}.reveal.visible{opacity:1;transform:translateY(0)}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
-
 /* Дополнительная адаптация для планшетов и небольших телефонов */
 @media (min-width:761px) and (max-width:1024px){
   :root{--max:920px}
@@ -95,7 +94,6 @@ footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-s
   .work-card:hover img{transform:none}
 }
 :focus-visible{outline:2px solid var(--lime);outline-offset:4px}
-
 </style>
 </head>
 <body>
@@ -179,8 +177,9 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   }
 
+  /* Блок контактов исключён из reveal-анимации, чтобы форма всегда была видна. */
   const revealElements = document.querySelectorAll(
-    '.section-head, .service, .work-card, .step, .banner, .contact-panel'
+    '.section-head, .service, .work-card, .step, .banner'
   );
 
   if ('IntersectionObserver' in window) {
