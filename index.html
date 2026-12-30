@@ -25,6 +25,66 @@ section{padding:86px 0}.section-head{display:flex;justify-content:space-between;
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 .reveal{opacity:0;transform:translateY(35px);transition:opacity .8s ease,transform .8s ease}.reveal.visible{opacity:1;transform:translateY(0)}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+/* Дополнительная адаптация для планшетов и небольших телефонов */
+@media (min-width:761px) and (max-width:1024px){
+  :root{--max:920px}
+  .wrap{width:min(var(--max),calc(100% - 48px))}
+  .navlinks{gap:18px;font-size:12px}
+  .nav-cta{padding:11px 14px;font-size:12px}
+  .hero{padding:64px 0 54px}
+  .hero-layout{gap:20px}
+  .hero-photo{height:360px}
+  .hero h1{font-size:clamp(40px,5.4vw,58px)}
+  .services{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .service{min-height:210px}
+  .service h3{margin-top:30px}
+  .process{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}
+  section{padding:72px 0}
+  .work-card{min-height:250px}
+  .work-card img{min-height:250px}
+}
+@media (max-width:760px){
+  .nav{height:68px}
+  .navlinks.show{top:68px;max-height:calc(100vh - 68px);overflow-y:auto}
+  .menu{min-width:44px;min-height:44px;display:grid;place-items:center}
+  .hero-layout{gap:24px}
+  .hero-photo{width:100%;height:clamp(220px,58vw,340px)}
+  .work-card img{height:240px;min-height:240px}
+  .work-card,.work-card:nth-child(3){min-height:240px}
+}
+@media (max-width:480px){
+  .wrap{width:calc(100% - 32px)}
+  .brand{font-size:12px;letter-spacing:.11em}
+  .hero{padding:42px 0 46px}
+  .hero h1{font-size:clamp(37px,11vw,49px);margin:17px 0 20px}
+  .hero-copy{font-size:15px}
+  .hero-actions{gap:10px;margin-top:24px}
+  .hero-actions .btn{width:100%}
+  .hero-note{display:grid;grid-template-columns:1fr;gap:16px;margin-top:34px;padding-top:18px}
+  section{padding:58px 0}
+  .section-head{margin-bottom:26px}
+  .section-head h2{font-size:clamp(32px,9vw,42px)}
+  .service{padding:22px;min-height:0}
+  .service h3{font-size:19px;margin:22px 0 8px}
+  .work-grid{gap:12px}
+  .work-card,.work-card:nth-child(3){min-height:205px}
+  .work-card img{height:205px;min-height:205px}
+  .work-label{left:16px;bottom:14px;font-size:10px}
+  .process{grid-template-columns:1fr;row-gap:22px}
+  .step h3{margin:12px 0 6px}
+  .banner,.contact-panel{padding:22px;border-radius:17px}
+  .banner h2{font-size:clamp(29px,8vw,38px)}
+  .contact-panel h2{font-size:clamp(31px,9vw,42px)}
+  .contact-hint .btn{max-width:100%;font-size:12px;padding:12px 14px}
+  .foot{flex-direction:column;gap:10px}
+}
+@media (hover:none){
+  .service:hover,.step:hover,.btn:hover{transform:none}
+  .work-card:hover img{transform:none}
+}
+:focus-visible{outline:2px solid var(--lime);outline-offset:4px}
+
 </style>
 </head>
 <body>
