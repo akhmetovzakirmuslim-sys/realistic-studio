@@ -94,10 +94,22 @@ footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-s
   .work-card:hover img{transform:none}
 }
 :focus-visible{outline:2px solid var(--lime);outline-offset:4px}
+
+/* FAQ — часто задаваемые вопросы */
+.faq-list{display:grid;gap:10px;max-width:900px;margin:0 auto}
+.faq-item{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:0 20px;transition:border-color .25s ease}
+.faq-item[open]{border-color:rgba(230,173,69,.55)}
+.faq-item summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:20px 0;font-weight:750;font-size:15px}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary:after{content:"+";color:var(--lime);font-size:25px;font-weight:400;line-height:1}
+.faq-item[open] summary:after{content:"−"}
+.faq-answer{color:var(--muted);font-size:14px;padding:0 34px 20px 0;max-width:760px}
+.faq-answer p{margin:0}
+
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="#">REALISTIC<span>®</span> STUDIO</a><nav class="navlinks"><a href="#services">Услуги</a><a href="#work">Подход</a><a href="#process">Этапы</a><a href="#contact">Контакты</a></nav><a class="nav-cta" href="#contact">Обсудить проект ↗</a><button class="menu" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-navigation">☰</button></div></header>
+<header><div class="wrap nav"><a class="brand" href="#">REALISTIC<span>®</span> STUDIO</a><nav class="navlinks"><a href="#services">Услуги</a><a href="#work">Подход</a><a href="#process">Этапы</a><a href="#faq">FAQ</a><a href="#contact">Контакты</a></nav><a class="nav-cta" href="#contact">Обсудить проект ↗</a><button class="menu" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-navigation">☰</button></div></header>
 <main>
 <section class="hero"><div class="wrap"><div class="hero-layout"><div><div class="eyebrow">AI creative studio · для кафе и ресторанов</div><h1>REALISTIC STUDIO —<br><em>визуал, который продаёт.</em></h1><p class="hero-copy">Создаём реалистичный визуальный контент для ресторанов и кафе: фотографии блюд, рекламные креативы и оформление социальных сетей.</p><div class="hero-actions"><a class="btn" href="#contact">Обсудить проект ↗</a><a class="btn secondary" href="#work">Смотреть работы ↓</a></div></div><img class="hero-photo" src="hero-steak.jpg" alt="Премиальная подача стейка в ресторане"></div><div class="hero-note"><div><strong>Премиальный визуал</strong>Золотая эстетика и внимание к деталям</div><div><strong>Для вашего бренда</strong>Единый стиль материалов</div><div><strong>Быстрый результат</strong>Понятный процесс работы</div></div></div></section>
 <section id="services"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Что мы делаем</div><h2>Контент для роста<br>вашего бренда.</h2></div><p>Помогаем кафе и ресторанам выглядеть убедительно в интернете и привлекать внимание к своим продуктам.</p></div><div class="services">
@@ -111,6 +123,45 @@ footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-s
 <section class="work" id="work"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Наш подход</div><h2>Меньше шаблонов.<br>Больше характера.</h2></div><p>Каждый материал должен работать на впечатление о заведении. Начинаем с задачи, аудитории и характера бренда.</p></div><div class="work-grid"><div class="work-card"><img src="pasta.jpg" alt="Паста с морепродуктами"><div class="work-label">Подача блюд</div></div><div class="work-card"><img src="drink.jpg" alt="Ягодный авторский напиток"><div class="work-label">Напитки и меню</div></div><div class="work-card"><img src="sushi.jpg" alt="Роллы с лососем"><div class="work-label">Ресторанный контент</div></div><div class="work-card"><img src="interior.jpg" alt="Премиальный интерьер ресторана"><div class="work-label">Атмосфера заведения</div></div></div></div></section>
 <section id="process"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Как работаем</div><h2>Четыре шага<br>к результату.</h2></div><p>Без сложных процессов: согласуем направление и последовательно доводим материалы до готового вида.</p></div><div class="process"><div class="step"><b>01 — БРИФ</b><h3>Знакомимся</h3><p>Уточняем задачу, аудиторию, формат и пожелания по стилю.</p></div><div class="step"><b>02 — ИДЕЯ</b><h3>Предлагаем</h3><p>Подбираем визуальное направление и согласуем концепцию.</p></div><div class="step"><b>03 — СОЗДАНИЕ</b><h3>Производим</h3><p>Готовим материалы и вносим согласованные корректировки.</p></div><div class="step"><b>04 — ФИНАЛ</b><h3>Передаём</h3><p>Отдаём готовые файлы в согласованных форматах.</p></div></div></div></section>
 <section><div class="wrap"><div class="banner"><div><div class="eyebrow">Есть идея?</div><h2>Давайте сделаем ваш бренд заметнее.</h2></div><a class="btn" href="#contact">Начать проект ↗</a></div></div></section>
+
+<section id="faq" class="faq-section">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">FAQ / Вопросы и ответы</div>
+        <h2>Всё, что важно<br>знать перед стартом.</h2>
+      </div>
+      <p>Коротко отвечаем на главные вопросы о работе с REALISTIC STUDIO.</p>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>Сколько стоит создание контента?</summary>
+        <div class="faq-answer"><p>Стоимость зависит от количества материалов, сложности задачи и выбранного формата. Напишите нам — обсудим проект и подготовим предложение.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Сколько времени занимает работа?</summary>
+        <div class="faq-answer"><p>Срок зависит от объёма проекта и сложности материалов. До начала работы согласуем этапы и сроки.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Можно ли заказать только одно изображение?</summary>
+        <div class="faq-answer"><p>Да, можно обсудить как отдельный визуал, так и серию материалов для меню, рекламы или социальных сетей.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Можно ли внести правки?</summary>
+        <div class="faq-answer"><p>Да. Количество и формат корректировок согласуем заранее, чтобы ожидания по результату были понятны обеим сторонам.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>В каком формате я получу готовые материалы?</summary>
+        <div class="faq-answer"><p>Подготовим файлы в форматах, подходящих для вашей задачи: например, для публикаций, сторис, меню или рекламных площадок.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Как начать сотрудничество?</summary>
+        <div class="faq-answer"><p>Заполните форму заявки в разделе «Контакты». Сообщение откроется в Telegram, после чего мы обсудим задачу и следующие шаги.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
 <section class="contact" id="contact"><div class="wrap"><div class="contact-panel">
 <div><div class="eyebrow">Контакты</div><h2>Расскажите<br>о своей задаче.</h2><p>Заполните короткую форму — она подготовит сообщение для REALISTIC STUDIO в Telegram.</p></div>
 <form class="contact-form" id="lead-form">
@@ -130,81 +181,4 @@ document.addEventListener('DOMContentLoaded', function () {
   if (nav && btn) {
     nav.id = 'mobile-navigation';
 
-    function closeMenu() {
-      nav.classList.remove('show');
-      btn.textContent = '☰';
-      btn.setAttribute('aria-expanded', 'false');
-      btn.setAttribute('aria-label', 'Открыть меню');
-    }
-
-    btn.addEventListener('click', function () {
-      const isOpen = nav.classList.toggle('show');
-      btn.textContent = isOpen ? '✕' : '☰';
-      btn.setAttribute('aria-expanded', String(isOpen));
-      btn.setAttribute('aria-label', isOpen ? 'Закрыть меню' : 'Открыть меню');
-    });
-
-    nav.querySelectorAll('a').forEach(function (link) {
-      link.addEventListener('click', closeMenu);
-    });
-
-    document.addEventListener('click', function (event) {
-      if (!nav.contains(event.target) && !btn.contains(event.target)) {
-        closeMenu();
-      }
-    });
-
-    window.addEventListener('resize', function () {
-      if (window.innerWidth > 760) closeMenu();
-    });
-  }
-
-  const leadForm = document.getElementById('lead-form');
-  if (leadForm) {
-    leadForm.addEventListener('submit', function (event) {
-      event.preventDefault();
-      if (!leadForm.reportValidity()) return;
-      const data = new FormData(leadForm);
-      const message = [
-        'Здравствуйте! Хочу обсудить проект с REALISTIC STUDIO.',
-        '',
-        'Имя: ' + data.get('name'),
-        'Контакт для связи: ' + data.get('contact'),
-        'Услуга: ' + data.get('service'),
-        'Задача: ' + (data.get('details') || 'Не указана')
-      ].join('\n');
-      window.open('https://t.me/M1llowe?text=' + encodeURIComponent(message), '_blank', 'noopener,noreferrer');
-    });
-  }
-
-  /* Блок контактов исключён из reveal-анимации, чтобы форма всегда была видна. */
-  const revealElements = document.querySelectorAll(
-    '.section-head, .service, .work-card, .step, .banner'
-  );
-
-  if ('IntersectionObserver' in window) {
-    revealElements.forEach(function (element) {
-      element.classList.add('reveal');
-    });
-
-    const revealObserver = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          revealObserver.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.15 });
-
-    revealElements.forEach(function (element) {
-      revealObserver.observe(element);
-    });
-  } else {
-    revealElements.forEach(function (element) {
-      element.classList.add('visible');
-    });
-  }
-});
-</script>
-</body>
-</html>
+    function closeMen
