@@ -15,7 +15,79 @@ section{padding:86px 0}.section-head{display:flex;justify-content:space-between;
 .process{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{border-top:1px solid var(--line);padding-top:18px}.step b{color:var(--lime);font-size:12px}.step h3{font-size:18px;margin:22px 0 8px}.step p{font-size:13px;color:var(--muted);margin:0}.banner{padding:54px;border-radius:22px;background:var(--lime);color:#171a11;display:flex;align-items:center;justify-content:space-between;gap:30px}.banner h2{font-size:clamp(30px,5vw,52px);line-height:1.02;letter-spacing:-.05em;margin:10px 0 0;max-width:650px}.banner .eyebrow{color:#465b1b}.banner .btn{background:#171a11;color:white;border-color:#171a11;white-space:nowrap}.contact{padding-bottom:100px}.contact-panel{border:1px solid var(--line);border-radius:20px;padding:36px;display:flex;justify-content:space-between;gap:30px;align-items:center}.contact-panel h2{font-size:clamp(32px,5vw,52px);letter-spacing:-.05em;line-height:1;margin:12px 0}.contact-panel p{color:var(--muted);max-width:480px;margin-bottom:0}.contact-hint{color:var(--muted);font-size:12px;max-width:240px}footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 @media(max-width:760px){.hero-layout{grid-template-columns:1fr}.hero-photo{height:280px;order:-1}.navlinks,.nav-cta{display:none}.menu{display:block}.hero{padding:76px 0 58px}.hero-note{margin-top:52px;gap:22px}.section-head{display:block}.section-head p{margin-top:18px}.services{grid-template-columns:1fr}.service{min-height:190px}.service h3{margin-top:28px}.work-grid{grid-template-columns:1fr}.work-card,.work-card:nth-child(3){grid-column:auto;min-height:220px}.process{grid-template-columns:1fr 1fr;row-gap:30px}.banner,.contact-panel{padding:28px;display:block}.banner .btn{margin-top:24px}.contact-hint{margin-top:24px}}
 .navlinks.show{display:flex;position:absolute;top:76px;left:0;right:0;padding:20px 22px;background:#191b18;flex-direction:column;gap:18px;border-bottom:1px solid var(--line)}
-</style></head>
+/* REALISTIC STUDIO — animations */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero .eyebrow,
+.hero h1,
+.hero-copy,
+.hero-actions,
+.hero-photo {
+  animation: fadeUp .9s ease both;
+}
+
+.hero h1 {
+  animation-delay: .15s;
+}
+
+.hero-copy {
+  animation-delay: .3s;
+}
+
+.hero-actions {
+  animation-delay: .45s;
+}
+
+.hero-photo {
+  animation-delay: .2s;
+}
+
+.service,
+.work-card,
+.step {
+  transition: transform .35s ease, border-color .35s ease,
+              box-shadow .35s ease;
+}
+
+.service:hover {
+  transform: translateY(-7px);
+  border-color: var(--lime);
+  box-shadow: 0 15px 35px rgba(230,173,69,.10);
+}
+
+.work-card:hover {
+  box-shadow: 0 18px 40px rgba(230,173,69,.15);
+}
+
+.step:hover {
+  transform: translateY(-5px);
+}
+
+.btn {
+  transition: all .3s ease;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}</style></head>
 <body>
 <header><div class="wrap nav"><a class="brand" href="#">REALISTIC<span>®</span> STUDIO</a><nav class="navlinks"><a href="#services">Услуги</a><a href="#work">Подход</a><a href="#process">Этапы</a><a href="#contact">Контакты</a></nav><a class="nav-cta" href="#contact">Обсудить проект ↗</a><button class="menu" aria-label="Открыть меню" aria-expanded="false">☰</button></div></header>
 <main>
