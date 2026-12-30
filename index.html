@@ -8,108 +8,27 @@
 <style>
 :root{--bg:#10110f;--panel:#191b18;--text:#f4f3ed;--muted:#a3a69d;--lime:#e6ad45;--line:rgba(255,255,255,.12);--max:1160px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
-header{position:sticky;top:0;z-index:5;background:rgba(16,17,15,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:850;letter-spacing:.13em;font-size:14px}.brand span{color:var(--lime)}.navlinks{display:flex;gap:30px;color:#c5c7bf;font-size:13px}.navlinks a:hover{color:var(--lime)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 19px;border-radius:999px;background:var(--lime);color:#171a11;font-weight:750;font-size:13px;border:1px solid var(--lime);transition:.2s}.nav-cta:hover,.btn:hover{transform:translateY(-2px);background:#d8ff88}.menu{display:none;background:none;border:0;color:white;font-size:25px}
+header{position:sticky;top:0;z-index:5;background:rgba(16,17,15,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:850;letter-spacing:.13em;font-size:14px}.brand span{color:var(--lime)}.navlinks{display:flex;gap:30px;color:#c5c7bf;font-size:13px}.navlinks a:hover{color:var(--lime)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 19px;border-radius:999px;background:var(--lime);color:#171a11;font-weight:750;font-size:13px;border:1px solid var(--lime);transition:.2s}.nav-cta:hover,.btn:hover{transform:translateY(-2px);background:#d8ff88}.menu{display:none;background:none;border:0;color:white;font-size:25px;cursor:pointer;padding:8px;position:relative;z-index:7}
 .hero{padding:80px 0 65px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 78% 45%,rgba(150,91,24,.20),transparent 45%),linear-gradient(110deg,#100d09,#17110b)}.hero-layout{display:grid;grid-template-columns:1fr 1.05fr;align-items:center;gap:26px}.hero-photo{width:100%;height:440px;object-fit:cover;border-radius:22px;border:1px solid rgba(230,173,69,.35);box-shadow:0 20px 70px rgba(0,0,0,.45)}.hero:after{content:"";position:absolute;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(230,173,69,.20),transparent 68%);right:-120px;top:20px;pointer-events:none}.eyebrow{color:var(--lime);font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:800}.hero h1{font-size:clamp(42px,6vw,72px);line-height:.98;letter-spacing:-.065em;max-width:900px;margin:22px 0 26px}.hero h1 em{font-style:normal;color:var(--lime)}.hero-copy{max-width:570px;color:var(--muted);font-size:17px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}.btn.secondary{background:transparent;color:var(--text);border-color:var(--line)}.hero-note{margin-top:58px;padding-top:22px;border-top:1px solid var(--line);display:flex;gap:42px;flex-wrap:wrap;color:var(--muted);font-size:12px}.hero-note strong{display:block;color:var(--text);font-size:14px;margin-bottom:3px}
 section{padding:86px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:34px}.section-head h2{font-size:clamp(34px,5vw,55px);line-height:1.02;letter-spacing:-.05em;margin:12px 0 0}.section-head p{max-width:390px;color:var(--muted);margin:0}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.service{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px;min-height:240px}.num{color:var(--lime);font-size:12px;letter-spacing:.12em}.service h3{font-size:21px;letter-spacing:-.03em;margin:42px 0 10px}.service p{color:var(--muted);font-size:14px;margin:0}
 .work{background:#15110c;color:#f4f3ed}.work .eyebrow{color:#e6ad45}.work .section-head p{color:#b4a995}.work-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}.work-card{border-radius:18px;overflow:hidden;min-height:290px;position:relative;background:#21180e}.work-card:nth-child(2){background:#21180e}.work-card:nth-child(3){background:#21180e;grid-column:1/-1;min-height:220px}.work-art{position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(48px,9vw,100px);font-weight:900;letter-spacing:-.08em;color:rgba(255,255,255,.0)}.work-card img{width:100%;height:100%;min-height:290px;object-fit:cover;display:block;transition:transform .5s}.work-card:hover img{transform:scale(1.04)}.work-card:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.72));pointer-events:none}.work-label{position:absolute;z-index:1;left:22px;bottom:18px;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#fff;text-shadow:0 1px 5px #000}
 .process{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{border-top:1px solid var(--line);padding-top:18px}.step b{color:var(--lime);font-size:12px}.step h3{font-size:18px;margin:22px 0 8px}.step p{font-size:13px;color:var(--muted);margin:0}.banner{padding:54px;border-radius:22px;background:var(--lime);color:#171a11;display:flex;align-items:center;justify-content:space-between;gap:30px}.banner h2{font-size:clamp(30px,5vw,52px);line-height:1.02;letter-spacing:-.05em;margin:10px 0 0;max-width:650px}.banner .eyebrow{color:#465b1b}.banner .btn{background:#171a11;color:white;border-color:#171a11;white-space:nowrap}.contact{padding-bottom:100px}.contact-panel{border:1px solid var(--line);border-radius:20px;padding:36px;display:flex;justify-content:space-between;gap:30px;align-items:center}.contact-panel h2{font-size:clamp(32px,5vw,52px);letter-spacing:-.05em;line-height:1;margin:12px 0}.contact-panel p{color:var(--muted);max-width:480px;margin-bottom:0}.contact-hint{color:var(--muted);font-size:12px;max-width:240px}footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 @media(max-width:760px){.hero-layout{grid-template-columns:1fr}.hero-photo{height:280px;order:-1}.navlinks,.nav-cta{display:none}.menu{display:block}.hero{padding:76px 0 58px}.hero-note{margin-top:52px;gap:22px}.section-head{display:block}.section-head p{margin-top:18px}.services{grid-template-columns:1fr}.service{min-height:190px}.service h3{margin-top:28px}.work-grid{grid-template-columns:1fr}.work-card,.work-card:nth-child(3){grid-column:auto;min-height:220px}.process{grid-template-columns:1fr 1fr;row-gap:30px}.banner,.contact-panel{padding:28px;display:block}.banner .btn{margin-top:24px}.contact-hint{margin-top:24px}}
-.navlinks.show{display:flex;position:absolute;top:76px;left:0;right:0;padding:20px 22px;background:#191b18;flex-direction:column;gap:18px;border-bottom:1px solid var(--line)}
-/* REALISTIC STUDIO — animations */
-
-@keyframes fadeUp {
-  from {
-    opacity: 0;
-    transform: translateY(30px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.hero .eyebrow,
-.hero h1,
-.hero-copy,
-.hero-actions,
-.hero-photo {
-  animation: fadeUp .9s ease both;
-}
-
-.hero h1 {
-  animation-delay: .15s;
-}
-
-.hero-copy {
-  animation-delay: .3s;
-}
-
-.hero-actions {
-  animation-delay: .45s;
-}
-
-.hero-photo {
-  animation-delay: .2s;
-}
-
-.service,
-.work-card,
-.step {
-  transition: transform .35s ease, border-color .35s ease,
-              box-shadow .35s ease;
-}
-.service:hover {
-  transform: translateY(-7px);
-  border-color: var(--lime);
-  box-shadow: 0 15px 35px rgba(230,173,69,.10);
-}
-
-.work-card:hover {
-  box-shadow: 0 18px 40px rgba(230,173,69,.15);
-}
-
-.step:hover {
-  transform: translateY(-5px);
-}
-
-.btn {
-  transition: all .3s ease;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation-duration: .01ms !important;
-    transition-duration: .01ms !important;
-    scroll-behavior: auto !important;
-  }
-}
-
-.reveal {
-  opacity: 0;
-  transform: translateY(35px);
-  transition: opacity .8s ease, transform .8s ease;
-}
-
-.reveal.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .reveal {
-    opacity: 1;
-    transform: none;
-    transition: none;
-  }
-}
-
-</style></head>
+.navlinks.show{display:flex;position:absolute;top:76px;left:0;right:0;padding:20px 22px;background:#191b18;flex-direction:column;gap:18px;border-bottom:1px solid var(--line);z-index:6}
+@keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+.hero .eyebrow,.hero h1,.hero-copy,.hero-actions,.hero-photo{animation:fadeUp .9s ease both}
+.hero h1{animation-delay:.15s}.hero-copy{animation-delay:.3s}.hero-actions{animation-delay:.45s}.hero-photo{animation-delay:.2s}
+.service,.work-card,.step{transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease}
+.service:hover{transform:translateY(-7px);border-color:var(--lime);box-shadow:0 15px 35px rgba(230,173,69,.10)}
+.work-card:hover{box-shadow:0 18px 40px rgba(230,173,69,.15)}.step:hover{transform:translateY(-5px)}
+.btn{transition:all .3s ease}html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+.reveal{opacity:0;transform:translateY(35px);transition:opacity .8s ease,transform .8s ease}.reveal.visible{opacity:1;transform:translateY(0)}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="#">REALISTIC<span>®</span> STUDIO</a><nav class="navlinks"><a href="#services">Услуги</a><a href="#work">Подход</a><a href="#process">Этапы</a><a href="#contact">Контакты</a></nav><a class="nav-cta" href="#contact">Обсудить проект ↗</a><button class="menu" aria-label="Открыть меню" aria-expanded="false">☰</button></div></header>
+<header><div class="wrap nav"><a class="brand" href="#">REALISTIC<span>®</span> STUDIO</a><nav class="navlinks"><a href="#services">Услуги</a><a href="#work">Подход</a><a href="#process">Этапы</a><a href="#contact">Контакты</a></nav><a class="nav-cta" href="#contact">Обсудить проект ↗</a><button class="menu" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-navigation">☰</button></div></header>
 <main>
 <section class="hero"><div class="wrap"><div class="hero-layout"><div><div class="eyebrow">AI creative studio · для кафе и ресторанов</div><h1>REALISTIC STUDIO —<br><em>визуал, который продаёт.</em></h1><p class="hero-copy">Создаём реалистичный визуальный контент для ресторанов и кафе: фотографии блюд, рекламные креативы и оформление социальных сетей.</p><div class="hero-actions"><a class="btn" href="#contact">Обсудить проект ↗</a><a class="btn secondary" href="#work">Смотреть работы ↓</a></div></div><img class="hero-photo" src="hero-steak.jpg" alt="Премиальная подача стейка в ресторане"></div><div class="hero-note"><div><strong>Премиальный визуал</strong>Золотая эстетика и внимание к деталям</div><div><strong>Для вашего бренда</strong>Единый стиль материалов</div><div><strong>Быстрый результат</strong>Понятный процесс работы</div></div></div></section>
 <section id="services"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Что мы делаем</div><h2>Контент для роста<br>вашего бренда.</h2></div><p>Помогаем кафе и ресторанам выглядеть убедительно в интернете и привлекать внимание к своим продуктам.</p></div><div class="services">
@@ -123,45 +42,73 @@ html {
 <section class="work" id="work"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Наш подход</div><h2>Меньше шаблонов.<br>Больше характера.</h2></div><p>Каждый материал должен работать на впечатление о заведении. Начинаем с задачи, аудитории и характера бренда.</p></div><div class="work-grid"><div class="work-card"><img src="pasta.jpg" alt="Паста с морепродуктами"><div class="work-label">Подача блюд</div></div><div class="work-card"><img src="drink.jpg" alt="Ягодный авторский напиток"><div class="work-label">Напитки и меню</div></div><div class="work-card"><img src="sushi.jpg" alt="Роллы с лососем"><div class="work-label">Ресторанный контент</div></div><div class="work-card"><img src="interior.jpg" alt="Премиальный интерьер ресторана"><div class="work-label">Атмосфера заведения</div></div></div></div></section>
 <section id="process"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Как работаем</div><h2>Четыре шага<br>к результату.</h2></div><p>Без сложных процессов: согласуем направление и последовательно доводим материалы до готового вида.</p></div><div class="process"><div class="step"><b>01 — БРИФ</b><h3>Знакомимся</h3><p>Уточняем задачу, аудиторию, формат и пожелания по стилю.</p></div><div class="step"><b>02 — ИДЕЯ</b><h3>Предлагаем</h3><p>Подбираем визуальное направление и согласуем концепцию.</p></div><div class="step"><b>03 — СОЗДАНИЕ</b><h3>Производим</h3><p>Готовим материалы и вносим согласованные корректировки.</p></div><div class="step"><b>04 — ФИНАЛ</b><h3>Передаём</h3><p>Отдаём готовые файлы в согласованных форматах.</p></div></div></div></section>
 <section><div class="wrap"><div class="banner"><div><div class="eyebrow">Есть идея?</div><h2>Давайте сделаем ваш бренд заметнее.</h2></div><a class="btn" href="#contact">Начать проект ↗</a></div></div></section>
-<section class="contact" id="contact"><div class="wrap"><div class="contact-panel"><div><div class="eyebrow">Контакты</div><h2>Расскажите<br>о своей задаче.</h2><p>Опишите, что нужно вашему заведению, — обсудим формат работы и подходящее решение.</p></div><div class="contact-hint">
-  <p>Готовы обсудить ваш проект?</p>
-  <a class="btn" href="https://t.me/M1llowe"
-     target="_blank" rel="noopener noreferrer">
-    Написать в Telegram ↗
-  </a>
-  <p>@M1llowe</p>
-</div></div></div></section>
-</main><footer><div class="wrap foot"><span class="brand">REALISTIC<span>®</span> STUDIO</span><span>AI-powered creative studio</span><span>© 2026 REALISTIC STUDIO</span></div></footer><script>const nav = document.querySelector('.navlinks');
-const btn = document.querySelector('.menu');
+<section class="contact" id="contact"><div class="wrap"><div class="contact-panel"><div><div class="eyebrow">Контакты</div><h2>Расскажите<br>о своей задаче.</h2><p>Опишите, что нужно вашему заведению, — обсудим формат работы и подходящее решение.</p></div><div class="contact-hint"><p>Готовы обсудить ваш проект?</p><a class="btn" href="https://t.me/M1llowe" target="_blank" rel="noopener noreferrer">Написать в Telegram ↗</a><p>@M1llowe</p></div></div></div></section>
+</main>
+<footer><div class="wrap foot"><span class="brand">REALISTIC<span>®</span> STUDIO</span><span>AI-powered creative studio</span><span>© 2026 REALISTIC STUDIO</span></div></footer>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const nav = document.querySelector('.navlinks');
+  const btn = document.querySelector('.menu');
 
-btn.addEventListener('click', function() {
-  nav.classList.toggle('show');
-});
+  if (nav && btn) {
+    nav.id = 'mobile-navigation';
 
-document.querySelectorAll('.navlinks a').forEach(function(link) {
-  link.addEventListener('click', function() {
-    nav.classList.remove('show');
-  });
-}); const revealElements = document.querySelectorAll(
-  '.section-head, .service, .work-card, .step, .banner, .contact-panel'
-);
-
-revealElements.forEach(element => {
-  element.classList.add('reveal');
-});
-
-const revealObserver = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('visible');
-      revealObserver.unobserve(entry.target);
+    function closeMenu() {
+      nav.classList.remove('show');
+      btn.textContent = '☰';
+      btn.setAttribute('aria-expanded', 'false');
+      btn.setAttribute('aria-label', 'Открыть меню');
     }
-  });
-}, {
-  threshold: 0.15
-});
 
-revealElements.forEach(element => {
-  revealObserver.observe(element);
-});</script>
-</body></html>
+    btn.addEventListener('click', function () {
+      const isOpen = nav.classList.toggle('show');
+      btn.textContent = isOpen ? '✕' : '☰';
+      btn.setAttribute('aria-expanded', String(isOpen));
+      btn.setAttribute('aria-label', isOpen ? 'Закрыть меню' : 'Открыть меню');
+    });
+
+    nav.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', closeMenu);
+    });
+
+    document.addEventListener('click', function (event) {
+      if (!nav.contains(event.target) && !btn.contains(event.target)) {
+        closeMenu();
+      }
+    });
+
+    window.addEventListener('resize', function () {
+      if (window.innerWidth > 760) closeMenu();
+    });
+  }
+
+  const revealElements = document.querySelectorAll(
+    '.section-head, .service, .work-card, .step, .banner, .contact-panel'
+  );
+
+  if ('IntersectionObserver' in window) {
+    revealElements.forEach(function (element) {
+      element.classList.add('reveal');
+    });
+
+    const revealObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    revealElements.forEach(function (element) {
+      revealObserver.observe(element);
+    });
+  } else {
+    revealElements.forEach(function (element) {
+      element.classList.add('visible');
+    });
+  }
+});
+</script>
+</body>
+</html>
