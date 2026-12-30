@@ -25,7 +25,7 @@ section{padding:86px 0}.section-head{display:flex;justify-content:space-between;
 @media(max-width:520px){.form-row{grid-template-columns:1fr}.contact-form .btn{width:100%}}
 footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 @media(max-width:760px){.hero-layout{grid-template-columns:1fr}.hero-photo{height:280px;order:-1}.navlinks,.nav-cta{display:none}.menu{display:block}.hero{padding:76px 0 58px}.hero-note{margin-top:52px;gap:22px}.section-head{display:block}.section-head p{margin-top:18px}.services{grid-template-columns:1fr}.service{min-height:190px}.service h3{margin-top:28px}.work-grid{grid-template-columns:1fr}.work-card,.work-card:nth-child(3){grid-column:auto;min-height:220px}.process{grid-template-columns:1fr 1fr;row-gap:30px}.banner,.contact-panel{padding:28px;display:block}.banner .btn{margin-top:24px}.contact-hint{margin-top:24px}}
-.navlinks.show{display:flex;position:absolute;top:76px;left:0;right:0;padding:20px 22px;background:#191b18;flex-direction:column;gap:18px;border-bottom:1px solid var(--line);z-index:6}
+.navlinks.show{display:flex!important;visibility:visible;opacity:1;position:absolute;top:76px;left:0;right:0;padding:20px 22px;background:#191b18;flex-direction:column;gap:18px;border-bottom:1px solid var(--line);z-index:6}
 @keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
 .hero .eyebrow,.hero h1,.hero-copy,.hero-actions,.hero-photo{animation:fadeUp .9s ease both}
 .hero h1{animation-delay:.15s}.hero-copy{animation-delay:.3s}.hero-actions{animation-delay:.45s}.hero-photo{animation-delay:.2s}
@@ -176,9 +176,7 @@ footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-s
 <script>
 document.addEventListener('DOMContentLoaded', function () {
   const nav = document.querySelector('.navlinks');
-  const btn = document.querySelector('.menu');
+  const menuButton = document.querySelector('.menu');
 
-  if (nav && btn) {
-    nav.id = 'mobile-navigation';
-
-    function closeMen
+  if (nav && menuButton) {
+   
