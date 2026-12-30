@@ -154,27 +154,5 @@ html {
   <p>@M1llowe</p>
 </div></div></div></section>
 </main><footer><div class="wrap foot"><span class="brand">REALISTIC<span>®</span> STUDIO</span><span>AI-powered creative studio</span><span>© 2026 REALISTIC STUDIO</span></div></footer>
-<script>const nav=document.querySelector('.navlinks'),btn=document.querySelector('.menu');btn.addEventListener('click',()=>{const open=nav.classList.toggle('show');btn.setAttribute('aria-expanded',String(open))});document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('show')));// Плавное появление блоков при прокрутке
-const revealElements = document.querySelectorAll(
-  'section, .work-card, .service-card'
-);
-
-revealElements.forEach(element => {
-  element.classList.add('reveal');
-});
-
-const revealObserver = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('visible');
-      revealObserver.unobserve(entry.target);
-    }
-  });
-}, {
-  threshold: 0.12
-});
-
-revealElements.forEach(element => {
-  revealObserver.observe(element);
-});</script>
+<script>const nav=document.querySelector('.navlinks'),btn=document.querySelector('.menu');btn.addEventListener('click',()=>{const open=nav.classList.toggle('show');btn.setAttribute('aria-expanded',String(open))});document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('show')));// </script>
 </body></html>
