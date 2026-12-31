@@ -1,182 +1,125 @@
 <!doctype html>
 <html lang="ru">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#10110f">
-<meta name="description" content="REALISTIC STUDIO — AI-контент и digital-решения для кафе и ресторанов.">
-<title>REALISTIC STUDIO — AI-контент для ресторанов</title>
+<meta name="description" content="REALISTIC STUDIO — создание современных одностраничных сайтов для бизнеса. Лендинги под ключ с адаптацией для телефонов.">
+<title>REALISTIC STUDIO — создание сайтов для бизнеса</title>
 <style>
 :root{--bg:#10110f;--panel:#191b18;--text:#f4f3ed;--muted:#a3a69d;--lime:#e6ad45;--line:rgba(255,255,255,.12);--max:1160px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
-header{position:sticky;top:0;z-index:5;background:rgba(16,17,15,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:850;letter-spacing:.13em;font-size:14px}.brand span{color:var(--lime)}.navlinks{display:flex;gap:30px;color:#c5c7bf;font-size:13px}.navlinks a:hover{color:var(--lime)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 19px;border-radius:999px;background:var(--lime);color:#171a11;font-weight:750;font-size:13px;border:1px solid var(--lime);transition:.2s}.nav-cta:hover,.btn:hover{transform:translateY(-2px);background:#d8ff88}.menu{display:none;background:none;border:0;color:white;font-size:25px;cursor:pointer;padding:8px;position:relative;z-index:7}
+header{position:sticky;top:0;z-index:5;background:rgba(16,17,15,.9);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:850;letter-spacing:.13em;font-size:14px}.brand span{color:var(--lime)}.navlinks{display:flex;gap:25px;color:#c5c7bf;font-size:13px}.navlinks a:hover{color:var(--lime)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 19px;border-radius:999px;background:var(--lime);color:#171a11;font-weight:750;font-size:13px;border:1px solid var(--lime);transition:.25s;cursor:pointer}.nav-cta:hover,.btn:hover{transform:translateY(-2px);background:#f0c36d}.menu{display:none;background:none;border:0;color:white;font-size:25px;cursor:pointer;padding:8px;position:relative;z-index:7}
 .hero{padding:80px 0 65px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 78% 45%,rgba(150,91,24,.20),transparent 45%),linear-gradient(110deg,#100d09,#17110b)}.hero-layout{display:grid;grid-template-columns:1fr 1.05fr;align-items:center;gap:26px}.hero-photo{width:100%;height:440px;object-fit:cover;border-radius:22px;border:1px solid rgba(230,173,69,.35);box-shadow:0 20px 70px rgba(0,0,0,.45)}.hero:after{content:"";position:absolute;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(230,173,69,.20),transparent 68%);right:-120px;top:20px;pointer-events:none}.eyebrow{color:var(--lime);font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:800}.hero h1{font-size:clamp(42px,6vw,72px);line-height:.98;letter-spacing:-.065em;max-width:900px;margin:22px 0 26px}.hero h1 em{font-style:normal;color:var(--lime)}.hero-copy{max-width:570px;color:var(--muted);font-size:17px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}.btn.secondary{background:transparent;color:var(--text);border-color:var(--line)}.hero-note{margin-top:58px;padding-top:22px;border-top:1px solid var(--line);display:flex;gap:42px;flex-wrap:wrap;color:var(--muted);font-size:12px}.hero-note strong{display:block;color:var(--text);font-size:14px;margin-bottom:3px}
-section{padding:86px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:34px}.section-head h2{font-size:clamp(34px,5vw,55px);line-height:1.02;letter-spacing:-.05em;margin:12px 0 0}.section-head p{max-width:390px;color:var(--muted);margin:0}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.service{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px;min-height:240px}.num{color:var(--lime);font-size:12px;letter-spacing:.12em}.service h3{font-size:21px;letter-spacing:-.03em;margin:42px 0 10px}.service p{color:var(--muted);font-size:14px;margin:0}
-.work{background:#15110c;color:#f4f3ed}.work .eyebrow{color:#e6ad45}.work .section-head p{color:#b4a995}.work-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}.work-card{border-radius:18px;overflow:hidden;min-height:290px;position:relative;background:#21180e}.work-card:nth-child(2){background:#21180e}.work-card:nth-child(3){background:#21180e;grid-column:1/-1;min-height:220px}.work-art{position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(48px,9vw,100px);font-weight:900;letter-spacing:-.08em;color:rgba(255,255,255,.0)}.work-card img{width:100%;height:100%;min-height:290px;object-fit:cover;display:block;transition:transform .5s}.work-card:hover img{transform:scale(1.04)}.work-card:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.72));pointer-events:none}.work-label{position:absolute;z-index:1;left:22px;bottom:18px;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#fff;text-shadow:0 1px 5px #000}
-.process{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{border-top:1px solid var(--line);padding-top:18px}.step b{color:var(--lime);font-size:12px}.step h3{font-size:18px;margin:22px 0 8px}.step p{font-size:13px;color:var(--muted);margin:0}.banner{padding:54px;border-radius:22px;background:var(--lime);color:#171a11;display:flex;align-items:center;justify-content:space-between;gap:30px}.banner h2{font-size:clamp(30px,5vw,52px);line-height:1.02;letter-spacing:-.05em;margin:10px 0 0;max-width:650px}.banner .eyebrow{color:#465b1b}.banner .btn{background:#171a11;color:white;border-color:#171a11;white-space:nowrap}.contact{padding-bottom:100px}.contact-panel{border:1px solid var(--line);border-radius:20px;padding:36px;display:flex;justify-content:space-between;gap:30px;align-items:center}.contact-panel h2{font-size:clamp(32px,5vw,52px);letter-spacing:-.05em;line-height:1;margin:12px 0}.contact-panel p{color:var(--muted);max-width:480px;margin-bottom:0}.contact-hint{color:var(--muted);font-size:12px;max-width:240px}
-.contact-panel{align-items:flex-start;flex-wrap:wrap}
-.contact-form{flex:1 1 420px;min-width:0;display:grid;gap:14px}
-.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.contact-form label{display:grid;gap:7px;color:var(--text);font-size:12px;font-weight:700}
-.contact-form input,.contact-form select,.contact-form textarea{width:100%;border:1px solid var(--line);border-radius:11px;background:#191b18;color:var(--text);font:inherit;font-size:14px;padding:13px 14px;min-width:0}
-.contact-form input::placeholder,.contact-form textarea::placeholder{color:#85887f}
-.contact-form textarea{min-height:110px;resize:vertical}
-.contact-form .btn{justify-self:start;cursor:pointer}
-.form-note{font-size:11px;color:var(--muted);margin:0;max-width:100%}
-@media(max-width:520px){.form-row{grid-template-columns:1fr}.contact-form .btn{width:100%}}
+section{padding:86px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:34px}.section-head h2{font-size:clamp(34px,5vw,55px);line-height:1.02;letter-spacing:-.05em;margin:12px 0 0}.section-head p{max-width:390px;color:var(--muted);margin:0}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.service{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px;min-height:220px}.num{color:var(--lime);font-size:12px;letter-spacing:.12em}.service h3{font-size:21px;letter-spacing:-.03em;margin:35px 0 10px}.service p{color:var(--muted);font-size:14px;margin:0}
+.pricing{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.price-card{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:19px;padding:27px;display:flex;flex-direction:column;min-height:100%}.price-card.featured{border-color:var(--lime);box-shadow:0 14px 40px rgba(230,173,69,.09)}.price-tag{font-size:11px;letter-spacing:.14em;color:var(--lime);font-weight:800}.price-card h3{font-size:23px;margin:12px 0 4px}.price{font-size:36px;font-weight:850;letter-spacing:-.05em;margin:8px 0 14px}.price small{font-size:13px;color:var(--muted);font-weight:500;letter-spacing:0}.price-desc{font-size:13px;color:var(--muted);min-height:42px}.price-card ul{list-style:none;padding:0;margin:18px 0 24px;display:grid;gap:10px;color:#d9d9d1;font-size:13px}.price-card li:before{content:"✓";color:var(--lime);font-weight:900;margin-right:9px}.price-card .btn{margin-top:auto;width:100%}.price-note{font-size:12px;color:var(--muted);margin:20px 0 0}
+.work{background:#15110c;color:#f4f3ed}.work .eyebrow{color:#e6ad45}.work .section-head p{color:#b4a995}.work-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}.work-card{border-radius:18px;overflow:hidden;min-height:290px;position:relative;background:#21180e}.work-card:nth-child(3){grid-column:1/-1;min-height:220px}.work-card img{width:100%;height:100%;min-height:290px;object-fit:cover;display:block;transition:transform .5s}.work-card:hover img{transform:scale(1.04)}.work-card:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.72));pointer-events:none}.work-label{position:absolute;z-index:1;left:22px;bottom:18px;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#fff;text-shadow:0 1px 5px #000}
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{border-top:1px solid var(--line);padding-top:18px;transition:transform .3s}.step b{color:var(--lime);font-size:12px}.step h3{font-size:18px;margin:22px 0 8px}.step p{font-size:13px;color:var(--muted);margin:0}.banner{padding:54px;border-radius:22px;background:var(--lime);color:#171a11;display:flex;align-items:center;justify-content:space-between;gap:30px}.banner h2{font-size:clamp(30px,5vw,52px);line-height:1.02;letter-spacing:-.05em;margin:10px 0 0;max-width:650px}.banner .eyebrow{color:#465b1b}.banner .btn{background:#171a11;color:white;border-color:#171a11;white-space:nowrap}
+.contact{padding-bottom:100px}.contact-panel{border:1px solid var(--line);border-radius:20px;padding:36px;display:flex;justify-content:space-between;gap:30px;align-items:flex-start;flex-wrap:wrap}.contact-panel h2{font-size:clamp(32px,5vw,52px);letter-spacing:-.05em;line-height:1;margin:12px 0}.contact-panel p{color:var(--muted);max-width:480px;margin-bottom:0}.contact-form{flex:1 1 420px;min-width:0;display:grid;gap:14px}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.contact-form label{display:grid;gap:7px;color:var(--text);font-size:12px;font-weight:700}.contact-form input,.contact-form select,.contact-form textarea{width:100%;border:1px solid var(--line);border-radius:11px;background:#191b18;color:var(--text);font:inherit;font-size:14px;padding:13px 14px;min-width:0}.contact-form input::placeholder,.contact-form textarea::placeholder{color:#85887f}.contact-form textarea{min-height:110px;resize:vertical}.contact-form .btn{justify-self:start}.form-note{font-size:11px;color:var(--muted);margin:0;max-width:100%}.contact-hint{color:var(--muted);font-size:12px;max-width:240px}
+.faq-list{display:grid;gap:10px;max-width:900px;margin:0 auto}.faq-item{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:0 20px;transition:border-color .25s}.faq-item[open]{border-color:rgba(230,173,69,.55)}.faq-item summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:20px 0;font-weight:750;font-size:15px}.faq-item summary::-webkit-details-marker{display:none}.faq-item summary:after{content:"+";color:var(--lime);font-size:25px;font-weight:400;line-height:1}.faq-item[open] summary:after{content:"−"}.faq-answer{color:var(--muted);font-size:14px;padding:0 34px 20px 0;max-width:760px}.faq-answer p{margin:0}
 footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-@media(max-width:760px){.hero-layout{grid-template-columns:1fr}.hero-photo{height:280px;order:-1}.navlinks,.nav-cta{display:none}.menu{display:block}.hero{padding:76px 0 58px}.hero-note{margin-top:52px;gap:22px}.section-head{display:block}.section-head p{margin-top:18px}.services{grid-template-columns:1fr}.service{min-height:190px}.service h3{margin-top:28px}.work-grid{grid-template-columns:1fr}.work-card,.work-card:nth-child(3){grid-column:auto;min-height:220px}.process{grid-template-columns:1fr 1fr;row-gap:30px}.banner,.contact-panel{padding:28px;display:block}.banner .btn{margin-top:24px}.contact-hint{margin-top:24px}}
-.navlinks.show{display:flex!important;visibility:visible;opacity:1;position:absolute;top:76px;left:0;right:0;padding:20px 22px;background:#191b18;flex-direction:column;gap:18px;border-bottom:1px solid var(--line);z-index:6}
-@keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
-.hero .eyebrow,.hero h1,.hero-copy,.hero-actions,.hero-photo{animation:fadeUp .9s ease both}
-.hero h1{animation-delay:.15s}.hero-copy{animation-delay:.3s}.hero-actions{animation-delay:.45s}.hero-photo{animation-delay:.2s}
-.service,.work-card,.step{transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease}
-.service:hover{transform:translateY(-7px);border-color:var(--lime);box-shadow:0 15px 35px rgba(230,173,69,.10)}
-.work-card:hover{box-shadow:0 18px 40px rgba(230,173,69,.15)}.step:hover{transform:translateY(-5px)}
-.btn{transition:all .3s ease}html{scroll-behavior:smooth}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
-.reveal{opacity:0;transform:translateY(35px);transition:opacity .8s ease,transform .8s ease}.reveal.visible{opacity:1;transform:translateY(0)}
-@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
-/* Дополнительная адаптация для планшетов и небольших телефонов */
-@media (min-width:761px) and (max-width:1024px){
-  :root{--max:920px}
-  .wrap{width:min(var(--max),calc(100% - 48px))}
-  .navlinks{gap:18px;font-size:12px}
-  .nav-cta{padding:11px 14px;font-size:12px}
-  .hero{padding:64px 0 54px}
-  .hero-layout{gap:20px}
-  .hero-photo{height:360px}
-  .hero h1{font-size:clamp(40px,5.4vw,58px)}
-  .services{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .service{min-height:210px}
-  .service h3{margin-top:30px}
-  .process{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}
-  section{padding:72px 0}
-  .work-card{min-height:250px}
-  .work-card img{min-height:250px}
-}
-@media (max-width:760px){
-  .nav{height:68px}
-  .navlinks.show{top:68px;max-height:calc(100vh - 68px);overflow-y:auto}
-  .menu{min-width:44px;min-height:44px;display:grid;place-items:center}
-  .hero-layout{gap:24px}
-  .hero-photo{width:100%;height:clamp(220px,58vw,340px)}
-  .work-card img{height:240px;min-height:240px}
-  .work-card,.work-card:nth-child(3){min-height:240px}
-}
-@media (max-width:480px){
-  .wrap{width:calc(100% - 32px)}
-  .brand{font-size:12px;letter-spacing:.11em}
-  .hero{padding:42px 0 46px}
-  .hero h1{font-size:clamp(37px,11vw,49px);margin:17px 0 20px}
-  .hero-copy{font-size:15px}
-  .hero-actions{gap:10px;margin-top:24px}
-  .hero-actions .btn{width:100%}
-  .hero-note{display:grid;grid-template-columns:1fr;gap:16px;margin-top:34px;padding-top:18px}
-  section{padding:58px 0}
-  .section-head{margin-bottom:26px}
-  .section-head h2{font-size:clamp(32px,9vw,42px)}
-  .service{padding:22px;min-height:0}
-  .service h3{font-size:19px;margin:22px 0 8px}
-  .work-grid{gap:12px}
-  .work-card,.work-card:nth-child(3){min-height:205px}
-  .work-card img{height:205px;min-height:205px}
-  .work-label{left:16px;bottom:14px;font-size:10px}
-  .process{grid-template-columns:1fr;row-gap:22px}
-  .step h3{margin:12px 0 6px}
-  .banner,.contact-panel{padding:22px;border-radius:17px}
-  .banner h2{font-size:clamp(29px,8vw,38px)}
-  .contact-panel h2{font-size:clamp(31px,9vw,42px)}
-  .contact-hint .btn{max-width:100%;font-size:12px;padding:12px 14px}
-  .foot{flex-direction:column;gap:10px}
-}
-@media (hover:none){
-  .service:hover,.step:hover,.btn:hover{transform:none}
-  .work-card:hover img{transform:none}
-}
+.service,.price-card,.work-card,.step{transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease}.service:hover,.price-card:hover{transform:translateY(-5px);border-color:var(--lime)}.work-card:hover{box-shadow:0 18px 40px rgba(230,173,69,.15)}
+.reveal{opacity:0;transform:translateY(25px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:translateY(0)}
+@media(max-width:1024px){.navlinks{gap:15px;font-size:12px}.services{grid-template-columns:repeat(2,minmax(0,1fr))}.pricing{grid-template-columns:1fr 1fr}.price-card:last-child{grid-column:1/-1}.hero-photo{height:360px}.process{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.hero-layout{grid-template-columns:1fr}.hero-photo{height:280px;order:-1}.navlinks,.nav-cta{display:none}.menu{display:grid;place-items:center;min-width:44px;min-height:44px}.hero{padding:55px 0 50px}.hero-note{margin-top:38px;gap:22px}.section-head{display:block}.section-head p{margin-top:18px}.services,.pricing{grid-template-columns:1fr}.price-card:last-child{grid-column:auto}.service{min-height:0}.service h3{margin-top:25px}.work-grid{grid-template-columns:1fr}.work-card,.work-card:nth-child(3){grid-column:auto;min-height:220px}.process{grid-template-columns:1fr 1fr}.banner{padding:28px;display:block}.banner .btn{margin-top:24px}.contact-panel{padding:28px;display:block}.contact-form{margin-top:25px}.form-row{grid-template-columns:1fr}.contact-hint{margin-top:24px}.navlinks.show{display:flex!important;position:absolute;top:68px;left:0;right:0;padding:20px 22px;background:#191b18;flex-direction:column;gap:18px;border-bottom:1px solid var(--line);z-index:6;max-height:calc(100vh - 68px);overflow-y:auto}}
+@media(max-width:480px){.wrap{width:calc(100% - 32px)}.brand{font-size:12px;letter-spacing:.11em}.hero{padding:42px 0 46px}.hero h1{font-size:clamp(37px,11vw,49px);margin:17px 0 20px}.hero-copy{font-size:15px}.hero-actions{gap:10px;margin-top:24px}.hero-actions .btn{width:100%}.hero-note{display:grid;grid-template-columns:1fr;gap:16px;margin-top:34px;padding-top:18px}section{padding:58px 0}.section-head{margin-bottom:26px}.section-head h2{font-size:clamp(32px,9vw,42px)}.service,.price-card{padding:22px}.service h3{font-size:19px;margin:22px 0 8px}.work-grid{gap:12px}.work-card,.work-card:nth-child(3){min-height:205px}.work-card img{height:205px;min-height:205px}.work-label{left:16px;bottom:14px;font-size:10px}.process{grid-template-columns:1fr;row-gap:22px}.step h3{margin:12px 0 6px}.banner,.contact-panel{padding:22px;border-radius:17px}.banner h2{font-size:clamp(29px,8vw,38px)}.contact-panel h2{font-size:clamp(31px,9vw,42px)}.foot{flex-direction:column;gap:10px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
 :focus-visible{outline:2px solid var(--lime);outline-offset:4px}
-
-/* FAQ — часто задаваемые вопросы */
-.faq-list{display:grid;gap:10px;max-width:900px;margin:0 auto}
-.faq-item{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:0 20px;transition:border-color .25s ease}
-.faq-item[open]{border-color:rgba(230,173,69,.55)}
-.faq-item summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:20px 0;font-weight:750;font-size:15px}
-.faq-item summary::-webkit-details-marker{display:none}
-.faq-item summary:after{content:"+";color:var(--lime);font-size:25px;font-weight:400;line-height:1}
-.faq-item[open] summary:after{content:"−"}
-.faq-answer{color:var(--muted);font-size:14px;padding:0 34px 20px 0;max-width:760px}
-.faq-answer p{margin:0}
-
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="#">REALISTIC<span>®</span> STUDIO</a><nav class="navlinks"><a href="#services">Услуги</a><a href="#work">Подход</a><a href="#process">Этапы</a><a href="#faq">FAQ</a><a href="#contact">Контакты</a></nav><a class="nav-cta" href="#contact">Обсудить проект ↗</a><button class="menu" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-navigation">☰</button></div></header>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#">REALISTIC<span>®</span> STUDIO</a>
+    <nav class="navlinks" id="mobile-navigation">
+      <a href="#services">Услуги</a><a href="#pricing">Цены</a><a href="#work">Работы</a><a href="#process">Этапы</a><a href="#faq">FAQ</a><a href="#contact">Контакты</a>
+    </nav>
+    <a class="nav-cta" href="#contact">Заказать сайт ↗</a>
+    <button class="menu" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-navigation">☰</button>
+  </div>
+</header>
 <main>
-<section class="hero"><div class="wrap"><div class="hero-layout"><div><div class="eyebrow">AI creative studio · для кафе и ресторанов</div><h1>REALISTIC STUDIO —<br><em>визуал, который продаёт.</em></h1><p class="hero-copy">Создаём реалистичный визуальный контент для ресторанов и кафе: фотографии блюд, рекламные креативы и оформление социальных сетей.</p><div class="hero-actions"><a class="btn" href="#contact">Обсудить проект ↗</a><a class="btn secondary" href="#work">Смотреть работы ↓</a></div></div><img class="hero-photo" src="hero-steak.jpg" alt="Премиальная подача стейка в ресторане"></div><div class="hero-note"><div><strong>Премиальный визуал</strong>Золотая эстетика и внимание к деталям</div><div><strong>Для вашего бренда</strong>Единый стиль материалов</div><div><strong>Быстрый результат</strong>Понятный процесс работы</div></div></div></section>
-<section id="services"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Что мы делаем</div><h2>Контент для роста<br>вашего бренда.</h2></div><p>Помогаем кафе и ресторанам выглядеть убедительно в интернете и привлекать внимание к своим продуктам.</p></div><div class="services">
-<article class="service"><div class="num">01 / VISUAL</div><h3>Визуал блюд и напитков</h3><p>Аппетитные AI-визуалы для меню, карточек, рекламы и социальных сетей.</p></article>
-<article class="service"><div class="num">02 / SOCIAL</div><h3>Контент для соцсетей</h3><p>Посты, сторис, обложки и серии материалов в едином визуальном стиле.</p></article>
-<article class="service"><div class="num">03 / CAMPAIGN</div><h3>Рекламные креативы</h3><p>Концепции и визуальные материалы для сезонных предложений, акций и запусков.</p></article>
-<article class="service"><div class="num">04 / BRAND</div><h3>Оформление бренда</h3><p>Визуальное направление, цветовые решения и оформление digital-площадок.</p></article>
-<article class="service"><div class="num">05 / MENU</div><h3>Меню и презентации</h3><p>Стильная подача блюд и предложений в цифровых и печатных материалах.</p></article>
-<article class="service"><div class="num">06 / IDEAS</div><h3>Креативные концепции</h3><p>Идеи для заметных публикаций и визуальных кампаний под задачи заведения.</p></article>
-</div></div></section>
-<section class="work" id="work"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Наш подход</div><h2>Меньше шаблонов.<br>Больше характера.</h2></div><p>Каждый материал должен работать на впечатление о заведении. Начинаем с задачи, аудитории и характера бренда.</p></div><div class="work-grid"><div class="work-card"><img src="pasta.jpg" alt="Паста с морепродуктами"><div class="work-label">Подача блюд</div></div><div class="work-card"><img src="drink.jpg" alt="Ягодный авторский напиток"><div class="work-label">Напитки и меню</div></div><div class="work-card"><img src="sushi.jpg" alt="Роллы с лососем"><div class="work-label">Ресторанный контент</div></div><div class="work-card"><img src="interior.jpg" alt="Премиальный интерьер ресторана"><div class="work-label">Атмосфера заведения</div></div></div></div></section>
-<section id="process"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Как работаем</div><h2>Четыре шага<br>к результату.</h2></div><p>Без сложных процессов: согласуем направление и последовательно доводим материалы до готового вида.</p></div><div class="process"><div class="step"><b>01 — БРИФ</b><h3>Знакомимся</h3><p>Уточняем задачу, аудиторию, формат и пожелания по стилю.</p></div><div class="step"><b>02 — ИДЕЯ</b><h3>Предлагаем</h3><p>Подбираем визуальное направление и согласуем концепцию.</p></div><div class="step"><b>03 — СОЗДАНИЕ</b><h3>Производим</h3><p>Готовим материалы и вносим согласованные корректировки.</p></div><div class="step"><b>04 — ФИНАЛ</b><h3>Передаём</h3><p>Отдаём готовые файлы в согласованных форматах.</p></div></div></div></section>
-<section><div class="wrap"><div class="banner"><div><div class="eyebrow">Есть идея?</div><h2>Давайте сделаем ваш бренд заметнее.</h2></div><a class="btn" href="#contact">Начать проект ↗</a></div></div></section>
-
-<section id="faq" class="faq-section">
+<section class="hero">
   <div class="wrap">
-    <div class="section-head">
+    <div class="hero-layout">
       <div>
-        <div class="eyebrow">FAQ / Вопросы и ответы</div>
-        <h2>Всё, что важно<br>знать перед стартом.</h2>
+        <div class="eyebrow">AI web studio · сайты для бизнеса</div>
+        <h1>REALISTIC STUDIO —<br><em>сайты, которые работают.</em></h1>
+        <p class="hero-copy">Создаём современные одностраничные сайты для бизнеса: продуманный дизайн, понятная структура и удобство на любом устройстве.</p>
+        <div class="hero-actions"><a class="btn" href="#contact">Обсудить проект ↗</a><a class="btn secondary" href="#pricing">Посмотреть цены ↓</a></div>
       </div>
-      <p>Коротко отвечаем на главные вопросы о работе с REALISTIC STUDIO.</p>
+      <img class="hero-photo" src="hero-steak.jpg" alt="Пример премиального визуального оформления">
     </div>
-    <div class="faq-list">
-      <details class="faq-item">
-        <summary>Сколько стоит создание контента?</summary>
-        <div class="faq-answer"><p>Стоимость зависит от количества материалов, сложности задачи и выбранного формата. Напишите нам — обсудим проект и подготовим предложение.</p></div>
-      </details>
-      <details class="faq-item">
-        <summary>Сколько времени занимает работа?</summary>
-        <div class="faq-answer"><p>Срок зависит от объёма проекта и сложности материалов. До начала работы согласуем этапы и сроки.</p></div>
-      </details>
-      <details class="faq-item">
-        <summary>Можно ли заказать только одно изображение?</summary>
-        <div class="faq-answer"><p>Да, можно обсудить как отдельный визуал, так и серию материалов для меню, рекламы или социальных сетей.</p></div>
-      </details>
-      <details class="faq-item">
-        <summary>Можно ли внести правки?</summary>
-        <div class="faq-answer"><p>Да. Количество и формат корректировок согласуем заранее, чтобы ожидания по результату были понятны обеим сторонам.</p></div>
-      </details>
-      <details class="faq-item">
-        <summary>В каком формате я получу готовые материалы?</summary>
-        <div class="faq-answer"><p>Подготовим файлы в форматах, подходящих для вашей задачи: например, для публикаций, сторис, меню или рекламных площадок.</p></div>
-      </details>
-      <details class="faq-item">
-        <summary>Как начать сотрудничество?</summary>
-        <div class="faq-answer"><p>Заполните форму заявки в разделе «Контакты». Сообщение откроется в Telegram, после чего мы обсудим задачу и следующие шаги.</p></div>
-      </details>
+    <div class="hero-note"><div><strong>Современный дизайн</strong>Под стиль вашего бизнеса</div><div><strong>Адаптация</strong>Для телефонов и компьютеров</div><div><strong>Понятный процесс</strong>От идеи до публикации</div></div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">Что мы делаем</div><h2>Сайт под задачи<br>вашего бизнеса.</h2></div><p>Помогаем представить компанию в интернете, показать услуги и привести посетителя к обращению.</p></div>
+    <div class="services">
+      <article class="service"><div class="num">01 / LANDING</div><h3>Продающие лендинги</h3><p>Одностраничные сайты с понятной структурой, преимуществами и призывом оставить заявку.</p></article>
+      <article class="service"><div class="num">02 / DESIGN</div><h3>Индивидуальный дизайн</h3><p>Подбираем визуальный стиль, цвета, типографику и оформление под ваш бренд.</p></article>
+      <article class="service"><div class="num">03 / MOBILE</div><h3>Мобильная адаптация</h3><p>Настраиваем отображение сайта на смартфонах, планшетах и компьютерах.</p></article>
+      <article class="service"><div class="num">04 / CONTENT</div><h3>Структура и контент</h3><p>Помогаем понятно представить услуги, преимущества, фотографии и ответы на вопросы.</p></article>
+      <article class="service"><div class="num">05 / CONTACT</div><h3>Формы и связь</h3><p>Добавляем кнопки связи, формы заявок и переходы в удобные мессенджеры.</p></article>
+      <article class="service"><div class="num">06 / LAUNCH</div><h3>Публикация сайта</h3><p>Помогаем разместить готовый сайт и проверить основные функции перед запуском.</p></article>
     </div>
   </div>
 </section>
 
-<section class="contact" id="contact"><div class="wrap"><div class="contact-panel">
-<div><div class="eyebrow">Контакты</div><h2>Расскажите<br>о своей задаче.</h2><p>Заполните короткую форму — она подготовит сообщение для REALISTIC STUDIO в Telegram.</p></div>
-<form class="contact-form" id="lead-form">
-<div class="form-row"><label>Ваше имя<input name="name" type="text" placeholder="Как к вам обращаться" autocomplete="name" required></label><label>Как с вами связаться<input name="contact" type="text" placeholder="Telegram или телефон" required></label></div>
-<label>Что вас интересует?<select name="service" required><option value="" disabled selected>Выберите услугу</option><option>Визуал блюд и напитков</option><option>Контент для соцсетей</option><option>Рекламные креативы</option><option>Оформление бренда</option><option>Меню и презентации</option><option>Другое / пока не определился</option></select></label>
-<label>Кратко о проекте<textarea name="details" placeholder="Что нужно сделать? Есть ли пожелания по стилю или срокам?"></textarea></label>
-<button class="btn" type="submit">Отправить заявку в Telegram ↗</button>
-<p class="form-note">После нажатия откроется Telegram с подготовленным сообщением. Проверьте его и нажмите «Отправить» — заявка не отправляется автоматически.</p>
-</form></div></div></section>
-</main>
-<footer><div class="wrap foot"><span class="brand">REALISTIC<span>®</span> STUDIO</span><span>AI-powered creative studio</span><span>© 2026 REALISTIC STUDIO</span></div></footer>
-<script>
-document.addEventListener('DOMContentLoaded', function () {
-  const nav = document.querySelector('.navlinks');
-  const menuButton = document.querySelector('.menu');
+<section id="pricing">
+  <div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">Понятная стоимость</div><h2>Выберите свой<br>формат сайта.</h2></div><p>Фиксируем состав работ до старта. Если нужна особая функция или нестандартная структура — рассчитаем отдельно.</p></div>
+    <div class="pricing">
+      <article class="price-card">
+        <div class="price-tag">01 / START</div><h3>Старт</h3><div class="price">4 990 ₽</div><p class="price-desc">Для небольшого бизнеса, которому нужна аккуратная страница в интернете.</p>
+        <ul><li>До 5 смысловых блоков</li><li>Адаптация под смартфоны</li><li>Кнопки связи и контакты</li><li>Базовое наполнение</li><li>Одна серия правок</li></ul>
+        <a class="btn" href="#contact" data-package="START — 4 990 ₽">Выбрать START ↗</a>
+      </article>
+      <article class="price-card featured">
+        <div class="price-tag">02 / BUSINESS</div><h3>Бизнес</h3><div class="price">9 990 ₽</div><p class="price-desc">Для компании, которой нужна полноценная презентация услуг и сбор заявок.</p>
+        <ul><li>До 8 смысловых блоков</li><li>Индивидуальный дизайн</li><li>Галерея или примеры работ</li><li>Форма заявки</li><li>Анимации и эффекты</li><li>Две серии правок</li></ul>
+        <a class="btn" href="#contact" data-package="BUSINESS — 9 990 ₽">Выбрать BUSINESS ↗</a>
+      </article>
+      <article class="price-card">
+        <div class="price-tag">03 / PREMIUM</div><h3>Премиум</h3><div class="price">14 990 ₽</div><p class="price-desc">Для бренда, которому важны выразительная подача и расширенная структура.</p>
+        <ul><li>До 10 смысловых блоков</li><li>Уникальная визуальная концепция</li><li>Галерея и расширенный контент</li><li>Форма заявки и кнопки связи</li><li>Продвинутые анимации</li><li>Базовая SEO-настройка</li><li>Две серии правок</li></ul>
+        <a class="btn" href="#contact" data-package="PREMIUM — 14 990 ₽">Выбрать PREMIUM ↗</a>
+      </article>
+    </div>
+    <p class="price-note">Цены указаны за разработку лендинга. Домен, платный хостинг, сторонние сервисы, тексты и дополнительные интеграции оплачиваются отдельно, если они потребуются. Итоговый состав работ и сроки согласуем до предоплаты.</p>
+  </div>
+</section>
 
-  if (nav && menuButton) {
-   
+<section class="work" id="work">
+  <div class="wrap"><div class="section-head"><div><div class="eyebrow">Наш подход</div><h2>Меньше шаблонов.<br>Больше характера.</h2></div><p>Каждый сайт должен отражать особенности бизнеса. Начинаем с задачи, аудитории и характера бренда.</p></div>
+    <div class="work-grid">
+      <div class="work-card"><img src="pasta.jpg" alt="Паста с морепродуктами"><div class="work-label">Подача блюд</div></div>
+      <div class="work-card"><img src="drink.jpg" alt="Ягодный авторский напиток"><div class="work-label">Напитки и меню</div></div>
+      <div class="work-card"><img src="sushi.jpg" alt="Роллы с лососем"><div class="work-label">Ресторанный контент</div></div>
+      <div class="work-card"><img src="interior.jpg" alt="Премиальный интерьер ресторана"><div class="work-label">Атмосфера заведения</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="process"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Как работаем</div><h2>Четыре шага<br>к запуску сайта.</h2></div><p>Согласуем задачу и последовательно доводим проект до готового результата.</p></div>
+  <div class="process"><div class="step"><b>01 — БРИФ</b><h3>Знакомимся</h3><p>Уточняем задачу, аудиторию, содержание и пожелания по стилю.</p></div><div class="step"><b>02 — КОНЦЕПЦИЯ</b><h3>Планируем</h3><p>Согласуем структуру страницы и визуальное направление.</p></div><div class="step"><b>03 — РАЗРАБОТКА</b><h3>Создаём</h3><p>Собираем сайт, проверяем адаптацию и вносим согласованные правки.</p></div><div class="step"><b>04 — ЗАПУСК</b><h3>Передаём</h3><p>Публикуем сайт и передаём необходимые материалы и доступы.</p></div></div>
+</div></section>
+
+<section><div class="wrap"><div class="banner"><div><div class="eyebrow">Есть идея?</div><h2>Давайте сделаем ваш бизнес заметнее.</h2></div><a class="btn" href="#contact">Начать проект ↗</a></div></div></section>
+
+<section id="faq"><div class="wrap"><div class="section-head"><div><div class="eyebrow">FAQ / Вопросы и ответы</div><h2>Всё, что важно<br>знать перед стартом.</h2></div><p>Коротко отвечаем на главные вопросы о создании сайта.</p></div>
+  <div class="faq-list">
+    <details class="faq-item"><summary>Сколько стоит создание сайта?</summary><div class="faq-answer"><p>Стоимость зависит от объёма и функций. На странице указаны базовые пакеты START, BUSINESS и PREMIUM. Нестандартные задачи оцениваются отдельно.</p></div></details>
+    <details class="faq-item"><summary>Сколько времени занимает разработка?</summary><div class="faq-answer"><p>Срок зависит от объёма проекта и готовности материалов. Согласуем сроки до начала работы.</p></div></details>
+    <details class="faq-item"><summary>Будет ли сайт работать на телефоне?</summary><div class="faq-answer"><p>Да, адаптация под смартфоны входит во все три пакета.</p></div></details>
+    <details class="faq-item"><summary>Можно ли изменить дизайн и содержание?</summary><div class="faq-answer"><p>Да. Состав и количество серий правок указаны в выбранном пакете. Дополнительные изменения можно согласовать отдельно.</p></div></details>
+    <details class="faq-item"><summary>Нужно ли покупать домен и хостинг?</summary><div class="faq-answer"><p>Для собственного адреса сайта обычно нужен домен и подходящее размещение. Их стоимость зависит от выбранного сервиса и оплачивается отдельно.</p></div></details>
+    <details class="faq-item"><summary>Как начать сотрудничество?</summary><div class="faq-answer"><p>Заполните форму ниже. Сообщение откроется в Telegram, где мы обсудим задачу, стоимость и сроки.</p></div></details>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap"><div class="contact-panel">
+  <div><div class="eyebrow">Контакты</div><h2>Расскажите<br>о своей задаче.</h2><p>Заполните короткую форму — подготовим сообщение для REALISTIC STUDIO в 
