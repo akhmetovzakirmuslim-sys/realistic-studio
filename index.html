@@ -6,6 +6,186 @@
 <meta name="theme-color" content="#10110f">
 <meta name="description" content="REALISTIC STUDIO — создание современных одностраничных сайтов для бизнеса. Лендинги под ключ с адаптацией для телефонов.">
 <title>REALISTIC STUDIO — создание сайтов для бизнеса</title>
+
+/* DEMO PORTFOLIO */
+.demo-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:16px;
+}
+.demo-card{
+  overflow:hidden;
+  background:#1a1b18;
+  border:1px solid var(--line);
+  border-radius:18px;
+}
+.demo-screen{
+  height:270px;
+  position:relative;
+  overflow:hidden;
+  padding:0 16px 16px;
+}
+.demo-browser{
+  height:25px;
+  margin:0 -16px 13px;
+  padding:0 12px;
+  display:flex;
+  align-items:center;
+  gap:5px;
+  background:rgba(0,0,0,.24);
+  font-size:8px;
+  color:rgba(255,255,255,.55);
+}
+.demo-browser i{
+  width:5px;height:5px;
+  border-radius:50%;
+  background:rgba(255,255,255,.42);
+}
+.demo-browser span{margin-left:7px}
+.demo-cafe{background:#e8dfd0;color:#28251f}
+.demo-cafe-top,.demo-beauty-nav,.demo-tech-nav{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  position:relative;
+  z-index:2;
+  font-size:8px;
+  letter-spacing:.08em;
+}
+.demo-cafe-top b{
+  font-family:Georgia,serif;
+  font-size:18px;
+  letter-spacing:.12em;
+}
+.demo-cafe-content{
+  position:relative;
+  z-index:2;
+  margin-top:39px;
+  max-width:70%;
+}
+.demo-cafe-content small,.demo-beauty-content small,.demo-tech-content small{
+  font-size:7px;
+  letter-spacing:.16em;
+  font-weight:800;
+}
+.demo-cafe-content strong{
+  display:block;
+  font:bold 39px/.92 Georgia,serif;
+  margin:10px 0;
+}
+.demo-cafe-content p,.demo-beauty-content p,.demo-tech-content p{
+  font-size:9px;
+  max-width:170px;
+}
+.demo-cafe-content em,.demo-beauty-content em,.demo-tech-content em{
+  display:inline-block;
+  margin-top:9px;
+  padding:8px 10px;
+  border:1px solid currentColor;
+  font-size:7px;
+  font-style:normal;
+}
+.demo-cafe-orb{
+  position:absolute;
+  width:175px;height:175px;
+  border-radius:50%;
+  right:-34px;bottom:-35px;
+  background:radial-gradient(circle at 35% 35%,#d9b477,#8d5b36 65%,#51351f);
+}
+.demo-beauty{background:#e8d9d4;color:#3e292b}
+.demo-beauty-nav b{font-size:17px;letter-spacing:.12em}
+.demo-beauty-nav b span{color:#a76f71}
+.demo-beauty-content{
+  position:relative;
+  z-index:2;
+  margin:43px 0 0 8px;
+}
+.demo-beauty-content strong{
+  display:block;
+  font:bold 34px/.96 Georgia,serif;
+  margin:10px 0;
+}
+.demo-beauty-content strong i{
+  font-weight:400;
+  color:#a76f71;
+}
+.demo-beauty-shape{
+  position:absolute;
+  right:-20px;bottom:-45px;
+  width:160px;height:210px;
+  border-radius:90px 90px 20px 20px;
+  background:linear-gradient(145deg,#c08f87,#815c5d);
+  transform:rotate(-17deg);
+}
+.demo-tech{background:#111c25;color:#edf4f1}
+.demo-tech-nav b{font-size:14px;letter-spacing:.1em}
+.demo-tech-nav b span{color:#78c6b0;margin-left:4px}
+.demo-tech-content{
+  position:relative;
+  z-index:2;
+  margin:42px 0 0 8px;
+}
+.demo-tech-content strong{
+  display:block;
+  font-size:39px;
+  line-height:.92;
+  letter-spacing:-.06em;
+  margin:10px 0;
+}
+.demo-tech-content em{border-color:#78c6b0;color:#9be0ca}
+.demo-tech-grid{
+  position:absolute;
+  right:-20px;bottom:-18px;
+  width:175px;height:175px;
+  opacity:.65;
+  background:
+    linear-gradient(90deg,transparent 48%,#78c6b0 49%,transparent 50%),
+    linear-gradient(transparent 48%,#78c6b0 49%,transparent 50%);
+  background-size:27px 27px;
+  transform:perspective(220px) rotateY(-22deg) rotateZ(-8deg);
+}
+.demo-card-body{padding:20px}
+.demo-meta{
+  display:flex;
+  justify-content:space-between;
+  gap:8px;
+  color:var(--lime);
+  font-size:8px;
+  letter-spacing:.09em;
+  font-weight:800;
+}
+.demo-card-body h3{font-size:21px;margin:12px 0 7px}
+.demo-card-body p{
+  font-size:13px;
+  color:var(--muted);
+  min-height:60px;
+  margin:0 0 18px;
+}
+.demo-link{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-top:1px solid var(--line);
+  padding-top:15px;
+  font-size:12px;
+  font-weight:750;
+}
+.demo-link span{color:var(--lime);font-size:18px}
+.demo-disclaimer{
+  margin:18px 0 0;
+  color:var(--muted);
+  font-size:11px;
+}
+@media(max-width:900px){
+  .demo-grid{grid-template-columns:1fr 1fr}
+  .demo-card:last-child{grid-column:1/-1}
+}
+@media(max-width:600px){
+  .demo-grid{grid-template-columns:1fr}
+  .demo-card:last-child{grid-column:auto}
+  .demo-screen{height:250px}
+  .demo-card-body p{min-height:0}
+}
 <style>
 :root{--bg:#10110f;--panel:#191b18;--text:#f4f3ed;--muted:#a3a69d;--lime:#e6ad45;--line:rgba(255,255,255,.12);--max:1160px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
