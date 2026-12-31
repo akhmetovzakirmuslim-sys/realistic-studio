@@ -6,186 +6,6 @@
 <meta name="theme-color" content="#10110f">
 <meta name="description" content="REALISTIC STUDIO — создание современных одностраничных сайтов для бизнеса. Лендинги под ключ с адаптацией для телефонов.">
 <title>REALISTIC STUDIO — создание сайтов для бизнеса</title>
-
-/* DEMO PORTFOLIO */
-.demo-grid{
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:16px;
-}
-.demo-card{
-  overflow:hidden;
-  background:#1a1b18;
-  border:1px solid var(--line);
-  border-radius:18px;
-}
-.demo-screen{
-  height:270px;
-  position:relative;
-  overflow:hidden;
-  padding:0 16px 16px;
-}
-.demo-browser{
-  height:25px;
-  margin:0 -16px 13px;
-  padding:0 12px;
-  display:flex;
-  align-items:center;
-  gap:5px;
-  background:rgba(0,0,0,.24);
-  font-size:8px;
-  color:rgba(255,255,255,.55);
-}
-.demo-browser i{
-  width:5px;height:5px;
-  border-radius:50%;
-  background:rgba(255,255,255,.42);
-}
-.demo-browser span{margin-left:7px}
-.demo-cafe{background:#e8dfd0;color:#28251f}
-.demo-cafe-top,.demo-beauty-nav,.demo-tech-nav{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  position:relative;
-  z-index:2;
-  font-size:8px;
-  letter-spacing:.08em;
-}
-.demo-cafe-top b{
-  font-family:Georgia,serif;
-  font-size:18px;
-  letter-spacing:.12em;
-}
-.demo-cafe-content{
-  position:relative;
-  z-index:2;
-  margin-top:39px;
-  max-width:70%;
-}
-.demo-cafe-content small,.demo-beauty-content small,.demo-tech-content small{
-  font-size:7px;
-  letter-spacing:.16em;
-  font-weight:800;
-}
-.demo-cafe-content strong{
-  display:block;
-  font:bold 39px/.92 Georgia,serif;
-  margin:10px 0;
-}
-.demo-cafe-content p,.demo-beauty-content p,.demo-tech-content p{
-  font-size:9px;
-  max-width:170px;
-}
-.demo-cafe-content em,.demo-beauty-content em,.demo-tech-content em{
-  display:inline-block;
-  margin-top:9px;
-  padding:8px 10px;
-  border:1px solid currentColor;
-  font-size:7px;
-  font-style:normal;
-}
-.demo-cafe-orb{
-  position:absolute;
-  width:175px;height:175px;
-  border-radius:50%;
-  right:-34px;bottom:-35px;
-  background:radial-gradient(circle at 35% 35%,#d9b477,#8d5b36 65%,#51351f);
-}
-.demo-beauty{background:#e8d9d4;color:#3e292b}
-.demo-beauty-nav b{font-size:17px;letter-spacing:.12em}
-.demo-beauty-nav b span{color:#a76f71}
-.demo-beauty-content{
-  position:relative;
-  z-index:2;
-  margin:43px 0 0 8px;
-}
-.demo-beauty-content strong{
-  display:block;
-  font:bold 34px/.96 Georgia,serif;
-  margin:10px 0;
-}
-.demo-beauty-content strong i{
-  font-weight:400;
-  color:#a76f71;
-}
-.demo-beauty-shape{
-  position:absolute;
-  right:-20px;bottom:-45px;
-  width:160px;height:210px;
-  border-radius:90px 90px 20px 20px;
-  background:linear-gradient(145deg,#c08f87,#815c5d);
-  transform:rotate(-17deg);
-}
-.demo-tech{background:#111c25;color:#edf4f1}
-.demo-tech-nav b{font-size:14px;letter-spacing:.1em}
-.demo-tech-nav b span{color:#78c6b0;margin-left:4px}
-.demo-tech-content{
-  position:relative;
-  z-index:2;
-  margin:42px 0 0 8px;
-}
-.demo-tech-content strong{
-  display:block;
-  font-size:39px;
-  line-height:.92;
-  letter-spacing:-.06em;
-  margin:10px 0;
-}
-.demo-tech-content em{border-color:#78c6b0;color:#9be0ca}
-.demo-tech-grid{
-  position:absolute;
-  right:-20px;bottom:-18px;
-  width:175px;height:175px;
-  opacity:.65;
-  background:
-    linear-gradient(90deg,transparent 48%,#78c6b0 49%,transparent 50%),
-    linear-gradient(transparent 48%,#78c6b0 49%,transparent 50%);
-  background-size:27px 27px;
-  transform:perspective(220px) rotateY(-22deg) rotateZ(-8deg);
-}
-.demo-card-body{padding:20px}
-.demo-meta{
-  display:flex;
-  justify-content:space-between;
-  gap:8px;
-  color:var(--lime);
-  font-size:8px;
-  letter-spacing:.09em;
-  font-weight:800;
-}
-.demo-card-body h3{font-size:21px;margin:12px 0 7px}
-.demo-card-body p{
-  font-size:13px;
-  color:var(--muted);
-  min-height:60px;
-  margin:0 0 18px;
-}
-.demo-link{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  border-top:1px solid var(--line);
-  padding-top:15px;
-  font-size:12px;
-  font-weight:750;
-}
-.demo-link span{color:var(--lime);font-size:18px}
-.demo-disclaimer{
-  margin:18px 0 0;
-  color:var(--muted);
-  font-size:11px;
-}
-@media(max-width:900px){
-  .demo-grid{grid-template-columns:1fr 1fr}
-  .demo-card:last-child{grid-column:1/-1}
-}
-@media(max-width:600px){
-  .demo-grid{grid-template-columns:1fr}
-  .demo-card:last-child{grid-column:auto}
-  .demo-screen{height:250px}
-  .demo-card-body p{min-height:0}
-}
 <style>
 :root{--bg:#10110f;--panel:#191b18;--text:#f4f3ed;--muted:#a3a69d;--lime:#e6ad45;--line:rgba(255,255,255,.12);--max:1160px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
@@ -230,6 +50,44 @@ footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-s
 .form-subtitle{font-size:13px!important;color:var(--muted)!important;margin:-8px 0 4px!important}
 .contact-panel{align-items:flex-start}
 @media(max-width:760px){.contact-info{margin-bottom:28px}.contact-direct{max-width:none}.contact-form .btn{width:100%}}
+\n
+/* Demo portfolio concepts */
+.demo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.demo-card{overflow:hidden;background:#1a1b18;border:1px solid var(--line);border-radius:18px;min-width:0}
+.demo-screen{height:270px;position:relative;overflow:hidden;padding:0 16px 16px}
+.demo-browser{height:25px;margin:0 -16px 13px;padding:0 12px;display:flex;align-items:center;gap:5px;background:rgba(0,0,0,.24);font-size:8px;color:rgba(255,255,255,.55)}
+.demo-browser i{width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,.42)}
+.demo-browser span{margin-left:7px}
+.demo-cafe{background:#e8dfd0;color:#28251f}
+.demo-cafe-top,.demo-beauty-nav,.demo-tech-nav{display:flex;align-items:center;justify-content:space-between;position:relative;z-index:2;font-size:8px;letter-spacing:.08em}
+.demo-cafe-top b{font-family:Georgia,serif;font-size:18px;letter-spacing:.12em}
+.demo-cafe-content{position:relative;z-index:2;margin-top:39px;max-width:70%}
+.demo-cafe-content small,.demo-beauty-content small,.demo-tech-content small{font-size:7px;letter-spacing:.16em;font-weight:800}
+.demo-cafe-content strong{display:block;font: bold 39px/.92 Georgia,serif;margin:10px 0}
+.demo-cafe-content p,.demo-beauty-content p,.demo-tech-content p{font-size:9px;max-width:170px}
+.demo-cafe-content em,.demo-beauty-content em,.demo-tech-content em{display:inline-block;margin-top:9px;padding:8px 10px;border:1px solid currentColor;font-size:7px;font-style:normal;letter-spacing:.08em}
+.demo-cafe-orb{position:absolute;width:175px;height:175px;border-radius:50%;right:-34px;bottom:-35px;background:radial-gradient(circle at 35% 35%,#d9b477,#8d5b36 65%,#51351f);box-shadow:0 12px 30px #8c7655;opacity:.9}
+.demo-beauty{background:#e8d9d4;color:#3e292b}
+.demo-beauty-nav b{font-size:17px;letter-spacing:.12em}.demo-beauty-nav b span{color:#a76f71}
+.demo-beauty-content{position:relative;z-index:2;margin:43px 0 0 8px}
+.demo-beauty-content strong{display:block;font: bold 34px/.96 Georgia,serif;margin:10px 0}
+.demo-beauty-content strong i{font-weight:400;color:#a76f71}
+.demo-beauty-shape{position:absolute;right:-20px;bottom:-45px;width:160px;height:210px;border-radius:90px 90px 20px 20px;background:linear-gradient(145deg,#c08f87,#815c5d);transform:rotate(-17deg);opacity:.85}
+.demo-tech{background:#111c25;color:#edf4f1}
+.demo-tech-nav b{font-size:14px;letter-spacing:.1em}.demo-tech-nav b span{color:#78c6b0;margin-left:4px}
+.demo-tech-content{position:relative;z-index:2;margin:42px 0 0 8px}
+.demo-tech-content strong{display:block;font-size:39px;line-height:.92;letter-spacing:-.06em;margin:10px 0}
+.demo-tech-content em{border-color:#78c6b0;color:#9be0ca}
+.demo-tech-grid{position:absolute;right:-20px;bottom:-18px;width:175px;height:175px;opacity:.65;background:linear-gradient(90deg,transparent 48%,#78c6b0 49%,transparent 50%),linear-gradient(transparent 48%,#78c6b0 49%,transparent 50%);background-size:27px 27px;transform:perspective(220px) rotateY(-22deg) rotateZ(-8deg)}
+.demo-card-body{padding:20px}
+.demo-meta{display:flex;justify-content:space-between;gap:8px;color:var(--lime);font-size:8px;letter-spacing:.09em;font-weight:800}
+.demo-card-body h3{font-size:21px;margin:12px 0 7px}
+.demo-card-body p{font-size:13px;color:var(--muted);min-height:60px;margin:0 0 18px}
+.demo-link{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:15px;font-size:12px;font-weight:750;color:#f4f3ed}
+.demo-link span{color:var(--lime);font-size:18px}
+.demo-disclaimer{margin:18px 0 0;color:var(--muted);font-size:11px}
+@media(max-width:900px){.demo-grid{grid-template-columns:1fr 1fr}.demo-card:last-child{grid-column:1/-1}.demo-card:last-child .demo-screen{height:250px}}
+@media(max-width:600px){.demo-grid{grid-template-columns:1fr}.demo-card:last-child{grid-column:auto}.demo-screen{height:250px}.demo-card-body p{min-height:0}}
 \n</style>
 </head>
 <body>
@@ -277,192 +135,321 @@ footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-s
   <div class="wrap">
     <div class="section-head"><div><div class="eyebrow">Понятная стоимость</div><h2>Выберите свой<br>формат сайта.</h2></div><p>Фиксируем состав работ до старта. Если нужна особая функция или нестандартная структура — рассчитаем отдельно.</p></div>
     <div class="pricing">
-      <article class="price-card">
-        <div class="price-tag">01 / START</div><h3>Старт</h3><div class="price">4 990 ₽</div><p class="price-desc">Для небольшого бизнеса, которому нужна аккуратная страница в интернете.</p>
-        <ul><li>До 5 смысловых блоков</li><li>Адаптация под смартфоны</li><li>Кнопки связи и контакты</li><li>Базовое наполнение</li><li>Одна серия правок</li></ul>
-        <a class="btn" href="#contact" data-package="START — 4 990 ₽">Выбрать START ↗</a>
-      </article>
-      <article class="price-card featured">
-        <div class="price-tag">02 / BUSINESS</div><h3>Бизнес</h3><div class="price">9 990 ₽</div><p class="price-desc">Для компании, которой нужна полноценная презентация услуг и сбор заявок.</p>
-        <ul><li>До 8 смысловых блоков</li><li>Индивидуальный дизайн</li><li>Галерея или примеры работ</li><li>Форма заявки</li><li>Анимации и эффекты</li><li>Две серии правок</li></ul>
-        <a class="btn" href="#contact" data-package="BUSINESS — 9 990 ₽">Выбрать BUSINESS ↗</a>
-      </article>
-      <article class="price-card">
-        <div class="price-tag">03 / PREMIUM</div><h3>Премиум</h3><div class="price">14 990 ₽</div><p class="price-desc">Для бренда, которому важны выразительная подача и расширенная структура.</p>
-        <ul><li>До 10 смысловых блоков</li><li>Уникальная визуальная концепция</li><li>Галерея и расширенный контент</li><li>Форма заявки и кнопки связи</li><li>Продвинутые анимации</li><li>Базовая SEO-настройка</li><li>Две серии правок</li></ul>
-        <a class="btn" href="#contact" data-package="PREMIUM — 14 990 ₽">Выбрать PREMIUM ↗</a>
-      </article>
-    </div>
-    <p class="price-note">Цены указаны за разработку лендинга. Домен, платный хостинг, сторонние сервисы, тексты и дополнительные интеграции оплачиваются отдельно, если они потребуются. Итоговый состав работ и сроки согласуем до предоплаты.</p>
-  </div>
+      <article class="price-card"
+>
+<div class="price-tag">START</div>
+<h3>Базовый</h3>
+<div class="price">5 000 ₽</div>
+<p class="price-desc">Для небольшого бизнеса и первого сайта.</p>
+<ul>
+<li>Одностраничный сайт</li>
+<li>Современный дизайн</li>
+<li>Мобильная адаптация</li>
+<li>Блоки услуг и контактов</li>
+<li>Кнопки связи</li>
+</ul>
+<a class="btn" href="#contact">Выбрать тариф ↗</a>
+</article>
+
+<article class="price-card featured">
+<div class="price-tag">POPULAR · РЕКОМЕНДУЕМ</div>
+<h3>Бизнес</h3>
+<div class="price">10 000 ₽</div>
+<p class="price-desc">Полноценная презентация вашего бизнеса.</p>
+<ul>
+<li>Всё из базового тарифа</li>
+<li>Индивидуальный дизайн</li>
+<li>Портфолио или галерея</li>
+<li>Форма заявки</li>
+<li>FAQ и дополнительные блоки</li>
+<li>Настройка анимаций</li>
+</ul>
+<a class="btn" href="#contact">Выбрать тариф ↗</a>
+</article>
+
+<article class="price-card">
+<div class="price-tag">PREMIUM</div>
+<h3>Премиум</h3>
+<div class="price">15 000 ₽</div>
+<p class="price-desc">Максимальная проработка сайта под ваш бренд.</p>
+<ul>
+<li>Всё из тарифа «Бизнес»</li>
+<li>Уникальная структура</li>
+<li>Расширенные анимации</li>
+<li>Дополнительные разделы</li>
+<li>Приоритетная поддержка</li>
+<li>Помощь с публикацией</li>
+</ul>
+<a class="btn" href="#contact">Выбрать тариф ↗</a>
+</article>
+</div>
+<p class="price-note">* Стоимость ориентировочная. Итоговая цена зависит от сложности проекта.</p>
+</div>
 </section>
 
 <section class="work" id="work">
-  <div class="wrap"><div class="section-head"><div><div class="eyebrow">Наш подход</div><h2>Меньше шаблонов.<br>Больше характера.</h2></div><p>Каждый сайт должен отражать особенности бизнеса. Начинаем с задачи, аудитории и характера бренда.</p></div>
-    <div class="work-grid">
-      <div class="work-card"><img src="pasta.jpg" alt="Паста с морепродуктами"><div class="work-label">Подача блюд</div></div>
-      <div class="work-card"><img src="drink.jpg" alt="Ягодный авторский напиток"><div class="work-label">Напитки и меню</div></div>
-      <div class="work-card"><img src="sushi.jpg" alt="Роллы с лососем"><div class="work-label">Ресторанный контент</div></div>
-      <div class="work-card"><img src="interior.jpg" alt="Премиальный интерьер ресторана"><div class="work-label">Атмосфера заведения</div></div>
-    </div>
-  </div>
+<div class="wrap">
+<div class="section-head">
+<div>
+<div class="eyebrow">Наше портфолио</div>
+<h2>Идеи, превращённые<br>в цифровой дизайн.</h2>
+</div>
+<p>Примеры концепций сайтов для разных направлений бизнеса.</p>
+</div>
+
+<div class="demo-grid">
+<article class="demo-card">
+<div class="demo-screen demo-cafe">
+<div class="demo-browser"><i></i><i></i><i></i><span>restaurant.example</span></div>
+<div class="demo-cafe-top"><b>MONA</b><span>МЕНЮ　 О НАС　 КОНТАКТЫ</span></div>
+<div class="demo-cafe-content">
+<small>РЕСТОРАН · ВКУС И АТМОСФЕРА</small>
+<strong>Вкус,<br>который<br>запоминается.</strong>
+<p>Откройте для себя новые гастрономические впечатления.</p>
+<em>ЗАБРОНИРОВАТЬ</em>
+</div>
+<div class="demo-cafe-orb"></div>
+</div>
+<div class="demo-card-body">
+<div class="demo-meta"><span>01 / RESTAURANT</span><span>LANDING</span></div>
+<h3>Ресторан MONA</h3>
+<p>Концепция сайта ресторана с акцентом на атмосферу, меню и бронирование столиков.</p>
+<div class="demo-link">Ресторанный бизнес <span>↗</span></div>
+</div>
+</article>
+
+<article class="demo-card">
+<div class="demo-screen demo-beauty">
+<div class="demo-browser"><i></i><i></i><i></i><span>beauty.example</span></div>
+<div class="demo-beauty-nav"><b>ELLE<span>.</span></b><span>УСЛУГИ　 МАСТЕРА　 ЗАПИСЬ</span></div>
+<div class="demo-beauty-content">
+<small>BEAUTY STUDIO</small>
+<strong>Твоя красота.<br><i>Твои правила.</i></strong>
+<p>Пространство ухода, красоты и уверенности в себе.</p>
+<em>ЗАПИСАТЬСЯ</em>
+</div>
+<div class="demo-beauty-shape"></div>
+</div>
+<div class="demo-card-body">
+<div class="demo-meta"><span>02 / BEAUTY</span><span>LANDING</span></div>
+<h3>Студия ELLE</h3>
+<p>Элегантный сайт студии красоты с презентацией услуг и онлайн-записью.</p>
+<div class="demo-link">Индустрия красоты <span>↗</span></div>
+</div>
+</article>
+
+<article class="demo-card">
+<div class="demo-screen demo-tech">
+<div class="demo-browser"><i></i><i></i><i></i><span>digital.example</span></div>
+<div class="demo-tech-nav"><b>NEXUS<span>TECH</span></b><span>РЕШЕНИЯ　 ПРОЕКТЫ　 СВЯЗЬ</span></div>
+<div class="demo-tech-content">
+<small>ТЕХНОЛОГИИ БУДУЩЕГО</small>
+<strong>Создаём<br>цифровые<br>возможности.</strong>
+<p>Современные решения для развития вашего бизнеса.</p>
+<em>НАЧАТЬ ПРОЕКТ</em>
+</div>
+<div class="demo-tech-grid"></div>
+</div>
+<div class="demo-card-body">
+<div class="demo-meta"><span>03 / TECHNOLOGY</span><span>LANDING</span></div>
+<h3>NEXUS TECH</h3>
+<p>Современная концепция технологической компании с акцентом на инновации.</p>
+<div class="demo-link">IT и технологии <span>↗</span></div>
+</div>
+</article>
+</div>
+<p class="demo-disclaimer">* Представленные проекты — демонстрационные концепции дизайна.</p>
+</div>
 </section>
 
-<section id="process"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Как работаем</div><h2>Четыре шага<br>к запуску сайта.</h2></div><p>Согласуем задачу и последовательно доводим проект до готового результата.</p></div>
-  <div class="process"><div class="step"><b>01 — БРИФ</b><h3>Знакомимся</h3><p>Уточняем задачу, аудиторию, содержание и пожелания по стилю.</p></div><div class="step"><b>02 — КОНЦЕПЦИЯ</b><h3>Планируем</h3><p>Согласуем структуру страницы и визуальное направление.</p></div><div class="step"><b>03 — РАЗРАБОТКА</b><h3>Создаём</h3><p>Собираем сайт, проверяем адаптацию и вносим согласованные правки.</p></div><div class="step"><b>04 — ЗАПУСК</b><h3>Передаём</h3><p>Публикуем сайт и передаём необходимые материалы и доступы.</p></div></div>
-</div></section>
+<section id="process">
+<div class="wrap">
+<div class="section-head">
+<div>
+<div class="eyebrow">Как мы работаем</div>
+<h2>От идеи до<br>готового сайта.</h2>
+</div>
+<p>Понятный процесс, в котором вы знаете, что происходит на каждом этапе.</p>
+</div>
+<div class="process">
+<article class="step"><b>01 / ОБСУЖДЕНИЕ</b><h3>Знакомимся</h3><p>Обсуждаем ваш бизнес, задачи, пожелания и будущую структуру сайта.</p></article>
+<article class="step"><b>02 / ДИЗАЙН</b><h3>Создаём</h3><p>Разрабатываем визуальный стиль и наполняем сайт необходимой информацией.</p></article>
+<article class="step"><b>03 / РАЗРАБОТКА</b><h3>Собираем</h3><p>Настраиваем адаптацию, кнопки, формы и проверяем работу всех элементов.</p></article>
+<article class="step"><b>04 / ЗАПУСК</b><h3>Публикуем</h3><p>Показываем готовый результат и помогаем разместить сайт в интернете.</p></article>
+</div>
+</div>
+</section>
 
-<section><div class="wrap"><div class="banner"><div><div class="eyebrow">Есть идея?</div><h2>Давайте сделаем ваш бизнес заметнее.</h2></div><a class="btn" href="#contact">Начать проект ↗</a></div></div></section>
-
-<section id="faq"><div class="wrap"><div class="section-head"><div><div class="eyebrow">FAQ / Вопросы и ответы</div><h2>Всё, что важно<br>знать перед стартом.</h2></div><p>Коротко отвечаем на главные вопросы о создании сайта.</p></div>
-  <div class="faq-list">
-    <details class="faq-item"><summary>Сколько стоит создание сайта?</summary><div class="faq-answer"><p>Стоимость зависит от объёма и функций. На странице указаны базовые пакеты START, BUSINESS и PREMIUM. Нестандартные задачи оцениваются отдельно.</p></div></details>
-    <details class="faq-item"><summary>Сколько времени занимает разработка?</summary><div class="faq-answer"><p>Срок зависит от объёма проекта и готовности материалов. Согласуем сроки до начала работы.</p></div></details>
-    <details class="faq-item"><summary>Будет ли сайт работать на телефоне?</summary><div class="faq-answer"><p>Да, адаптация под смартфоны входит во все три пакета.</p></div></details>
-    <details class="faq-item"><summary>Можно ли изменить дизайн и содержание?</summary><div class="faq-answer"><p>Да. Состав и количество серий правок указаны в выбранном пакете. Дополнительные изменения можно согласовать отдельно.</p></div></details>
-    <details class="faq-item"><summary>Нужно ли покупать домен и хостинг?</summary><div class="faq-answer"><p>Для собственного адреса сайта обычно нужен домен и подходящее размещение. Их стоимость зависит от выбранного сервиса и оплачивается отдельно.</p></div></details>
-    <details class="faq-item"><summary>Как начать сотрудничество?</summary><div class="faq-answer"><p>Заполните форму ниже. Сообщение откроется в Telegram, где мы обсудим задачу, стоимость и сроки.</p></div></details>
-  </div>
-</div></section>
+<section>
+<div class="wrap">
+<div class="banner">
+<div>
+<div class="eyebrow">Ваш бизнес заслуживает большего</div>
+<h2>Готовы вывести свой бизнес в интернет?</h2>
+</div>
+<a class="btn" href="#contact">Обсудить проект ↗</a>
+</div>
+</div>
+</section>
 
 <section class="contact" id="contact">
-  <div class="wrap">
-    <div class="section-head">
-      <div><div class="eyebrow">Связаться с нами</div><h2>Давайте обсудим<br>ваш будущий сайт.</h2></div>
-      <p>Напишите напрямую или оставьте заявку. Расскажите, чем занимается ваш бизнес и что хотите получить — вместе определим следующий шаг.</p>
-    </div>
-    <div class="contact-panel">
-      <div class="contact-info">
-        <div class="eyebrow">Контакты REALISTIC STUDIO</div>
-        <h2>Начнём с<br>вашей идеи.</h2>
-        <p>Можно задать вопрос, обсудить стоимость или сразу рассказать о проекте.</p>
-        <a class="contact-direct" href="https://t.me/M1llowe" target="_blank" rel="noopener noreferrer">
-          <span class="contact-direct-icon">↗</span><span><strong>Telegram</strong><small>@M1llowe · написать напрямую</small></span>
-        </a>
-        <p class="contact-hint">Обычно удобнее всего начать с короткого сообщения в Telegram.</p>
-      </div>
-      <form class="contact-form" id="lead-form">
-        <div class="form-title">Оставить заявку</div>
-        <p class="form-subtitle">Заполните несколько полей — заявка подготовится в Telegram.</p>
-        <div class="form-row">
-          <label>Как к вам обращаться? *
-            <input name="name" type="text" placeholder="Ваше имя" autocomplete="name" required>
-          </label>
-          <label>Как с вами связаться? *
-            <input name="contact" type="text" placeholder="@username или телефон" autocomplete="tel" required>
-          </label>
-        </div>
-        <label>Чем занимается ваш бизнес?
-          <input name="business" type="text" placeholder="Например: салон красоты, кафе, магазин">
-        </label>
-        <label>Что нужно сделать? *
-          <select name="service" required>
-            <option value="" disabled selected>Выберите, что вас интересует</option>
-            <option>Лендинг START — 4 990 ₽</option>
-            <option>Сайт BUSINESS — 9 990 ₽</option>
-            <option>Сайт PREMIUM — 14 990 ₽</option>
-            <option>Пока не знаю, нужна консультация</option>
-            <option>Доработка существующего сайта</option>
-          </select>
-        </label>
-        <label>Расскажите о задаче
-          <textarea name="details" placeholder="Что хотите разместить на сайте? Есть ли примеры или пожелания?"></textarea>
-        </label>
-        <button class="btn" type="submit">Отправить заявку в Telegram ↗</button>
-        <p class="form-note">После нажатия откроется Telegram с готовым текстом. Проверьте его и нажмите «Отправить» — без вашего подтверждения сообщение не отправляется.</p>
-      </form>
-    </div>
-  </div>
+<div class="wrap">
+<div class="contact-panel">
+<div class="contact-info">
+<div class="eyebrow">Свяжитесь с нами</div>
+<h2>Давайте создадим<br>что-то крутое.</h2>
+<p>Расскажите о своей идее. Обсудим задачу, подберём подходящий формат и ответим на ваши вопросы.</p>
+
+<a class="contact-direct" href="https://t.me/M1llowe" target="_blank" rel="noopener">
+<div class="contact-direct-icon">↗</div>
+<div><strong>Написать в Telegram</strong><small>@M1llowe · Ответим лично</small></div>
+</a>
+</div>
+
+<form class="contact-form" id="contactForm">
+<div class="form-title">Оставить заявку</div>
+<p class="form-subtitle">Заполните форму — и мы свяжемся с вами.</p>
+
+<div class="form-row">
+<label>Ваше имя
+<input type="text" name="name" placeholder="Как к вам обращаться?" required>
+</label>
+<label>Контакт для связи
+<input type="text" name="contact" placeholder="Telegram или телефон" required>
+</label>
+</div>
+
+<label>Какой сайт вам нужен?
+<select name="service" required>
+<option value="">Выберите вариант</option>
+<option>Сайт для ресторана / кафе</option>
+<option>Сайт для салона красоты</option>
+<option>Сайт для бизнеса / компании</option>
+<option>Интернет-магазин</option>
+<option>Другое</option>
+</select>
+</label>
+
+<label>Расскажите о проекте
+<textarea name="message" placeholder="Кратко опишите вашу идею..."></textarea>
+</label>
+
+<button class="btn" type="submit">Отправить заявку ↗</button>
+<p class="form-note">Нажимая кнопку, вы соглашаетесь на обработку предоставленных контактных данных для ответа на заявку.</p>
+</form>
+</div>
+</div>
+</section>
+
+<section id="faq">
+<div class="wrap">
+<div class="section-head">
+<div>
+<div class="eyebrow">FAQ</div>
+<h2>Частые вопросы.</h2>
+</div>
+<p>Коротко отвечаем на то, что обычно интересует перед заказом сайта.</p>
+</div>
+
+<div class="faq-list">
+<details class="faq-item">
+<summary>Сколько времени занимает создание сайта?</summary>
+<div class="faq-answer"><p>В среднем от 3 до 10 дней. Срок зависит от количества разделов, сложности дизайна и готовности материалов.</p></div>
+</details>
+<details class="faq-item">
+<summary>Будет ли сайт работать на телефоне?</summary>
+<div class="faq-answer"><p>Да. Мы адаптируем страницы для смартфонов, планшетов и компьютеров.</p></div>
+</details>
+<details class="faq-item">
+<summary>Можно ли сделать сайт в моём стиле?</summary>
+<div class="faq-answer"><p>Конечно. Подберём цвета, шрифты, изображения и оформление под ваш бренд.</p></div>
+</details>
+<details class="faq-item">
+<summary>Что нужно для начала работы?</summary>
+<div class="faq-answer"><p>Достаточно рассказать о бизнесе и задаче. Остальные материалы и структуру обсудим вместе.</p></div>
+</details>
+<details class="faq-item">
+<summary>Как я получу готовый сайт?</summary>
+<div class="faq-answer"><p>После согласования результата поможем опубликовать сайт и передадим необходимые файлы.</p></div>
+</details>
+</div>
+</div>
 </section>
 </main>
-<footer><div class="wrap foot"><span class="brand">REALISTIC<span>®</span> STUDIO</span><span>AI-powered web studio</span><span>© 2026 REALISTIC STUDIO</span></div></footer>
-<script>
-document.addEventListener('DOMContentLoaded', function () {
-  const nav = document.getElementById('mobile-navigation');
-  const menuButton = document.querySelector('.menu');
 
-  function closeMenu() {
-    if (!nav || !menuButton) return;
-    nav.classList.remove('show');
+<footer>
+<div class="wrap foot">
+<div>© 2026 REALISTIC STUDIO. Все права защищены.</div>
+<div>Современные сайты для вашего бизнеса.</div>
+<a href="https://t.me/M1llowe" target="_blank" rel="noopener">Telegram ↗</a>
+</div>
+</footer>
+
+<script>
+const menuButton = document.querySelector('.menu');
+const navigation = document.querySelector('.navlinks');
+
+menuButton.addEventListener('click', () => {
+  const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
+  menuButton.setAttribute('aria-expanded', String(!isOpen));
+  navigation.classList.toggle('show', !isOpen);
+  menuButton.setAttribute('aria-label', isOpen ? 'Открыть меню' : 'Закрыть меню');
+});
+
+navigation.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
     menuButton.setAttribute('aria-expanded', 'false');
     menuButton.setAttribute('aria-label', 'Открыть меню');
-  }
-
-  if (nav && menuButton) {
-    menuButton.addEventListener('click', function (event) {
-      event.stopPropagation();
-      const open = menuButton.getAttribute('aria-expanded') !== 'true';
-      menuButton.setAttribute('aria-expanded', String(open));
-      menuButton.setAttribute('aria-label', open ? 'Закрыть меню' : 'Открыть меню');
-      nav.classList.toggle('show', open);
-    });
-
-    nav.querySelectorAll('a').forEach(function (link) {
-      link.addEventListener('click', closeMenu);
-    });
-
-    document.addEventListener('click', function (event) {
-      if (!nav.contains(event.target) && !menuButton.contains(event.target)) closeMenu();
-    });
-
-    document.addEventListener('keydown', function (event) {
-      if (event.key === 'Escape') closeMenu();
-    });
-
-    window.addEventListener('resize', function () {
-      if (window.innerWidth > 760) closeMenu();
-    });
-  }
-
-  document.querySelectorAll('[data-package]').forEach(function (button) {
-    button.addEventListener('click', function () {
-      const select = document.querySelector('#lead-form select[name="service"]');
-      if (!select) return;
-      const packageName = button.getAttribute('data-package');
-      Array.from(select.options).forEach(function (option) {
-        if (option.textContent.trim() === packageName) select.value = option.value;
-      });
-      document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
-    });
+    navigation.classList.remove('show');
   });
+});
 
-  const form = document.getElementById('lead-form');
-  if (form) {
-    form.addEventListener('submit', function (event) {
-      event.preventDefault();
-      if (!form.reportValidity()) return;
-
-      const data = new FormData(form);
-      const fields = [
-        'Здравствуйте! Хочу обсудить сайт с REALISTIC STUDIO.',
-        '',
-        'Как обращаться: ' + String(data.get('name') || '').trim(),
-        'Контакт для связи: ' + String(data.get('contact') || '').trim(),
-        'Сфера бизнеса: ' + (String(data.get('business') || '').trim() || 'Не указана'),
-        'Что интересует: ' + String(data.get('service') || '').trim(),
-        'Задача: ' + (String(data.get('details') || '').trim() || 'Хочу обсудить детали.')
-      ];
-      const telegramUrl = 'https://t.me/M1llowe?text=' + encodeURIComponent(fields.join('\n'));
-      window.location.href = telegramUrl;
-    });
-  }
-
-  const revealItems = document.querySelectorAll('.service,.price-card,.work-card,.step,.faq-item');
-  if ('IntersectionObserver' in window) {
-    const observer = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.08 });
-    revealItems.forEach(function (item) {
-      item.classList.add('reveal');
-      observer.observe(item);
-    });
+document.addEventListener('click', event => {
+  if (!event.target.closest('.nav')) {
+    menuButton.setAttribute('aria-expanded', 'false');
+    menuButton.setAttribute('aria-label', 'Открыть меню');
+    navigation.classList.remove('show');
   }
 });
+
+const revealObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll('.service, .price-card, .step, .section-head, .demo-card, .banner, .contact-panel, .faq-item').forEach(el => {
+  el.classList.add('reveal');
+  revealObserver.observe(el);
+});
+
+const contactForm = document.getElementById('contactForm');
+
+contactForm.addEventListener('submit', event => {
+  event.preventDefault();
+
+  const data = new FormData(contactForm);
+  const name = data.get('name').trim();
+  const contact = data.get('contact').trim();
+  const service = data.get('service');
+  const message = data.get('message').trim();
+
+  const telegramMessage = 
+`Здравствуйте! Хочу обсудить создание сайта.
+
+Имя: ${name}
+Контакт для связи: ${contact}
+Тип сайта: ${service}
+Описание: ${message || 'Не указано'}`;
+
+  const telegramUrl = `https://t.me/M1llowe?text=${encodeURIComponent(telegramMessage)}`;
+
+  window.open(telegramUrl, '_blank', 'noopener,noreferrer');
+});
+
 </script>
 </body>
 </html>
